@@ -1,0 +1,44 @@
+import { Meta, Canvas } from "@storybook/blocks";
+import * as GraphicStories from "../components/Graphic/Graphic.stories";
+
+<Meta title="Foundations/Graphic" />
+
+# Graphic
+
+LINE 서비스 전반(금융, ID, IT, 커머스, 음식 등)에서 일관된 브랜드 경험을 주기 위한 오브젝트 그래픽입니다.
+그래픽 소스를 **분해하고 조합해서** 다양한 상황을 표현할 수 있습니다.
+
+## 카테고리
+
+| 카테고리 | 표현하는 개념 |
+| --- | --- |
+| Finance | 금융, 경제 |
+| ID & Certification | 신원 확인, 인증 |
+| IT & Devices | IT, 각종 기기 |
+| E-commerce | 쇼핑, 커머스 |
+| Food | 음식 |
+| Medical | 의료 |
+| Transport | 교통, 지도·위치 |
+| Hands & Gesture | 손 모양과 동작 |
+| UI Components | UI 컴포넌트를 단순화한 그림 (위치에 따라 상/하/좌/우로 구분) |
+| Travel · Beauty · Sports · Construction · Anniversary | 여행, 뷰티, 스포츠, 공사, 기념일 |
+| Other Objects | 그 밖의 유용한 사물·개념 |
+
+## 활용
+
+- **Application** — 여러 소스를 분해·조합해 새 그래픽을 만듭니다.
+- **Popup graphic** — 팝업에 들어가는 그래픽도 같은 방식으로 분해·조립해 씁니다. → [Popup](?path=/docs/components-overlay-popup--docs)
+
+## Pax Def 그래픽 라이브러리
+
+아래는 위 카테고리 구성에 맞춰 Pax Def에서 새로 그린 단순 도형 그래픽입니다(LINE 원본 일러스트가 아님).
+색은 [Rainbow Color](?path=/docs/foundations-rainbow-color--docs) 토큰만 사용하며, 다크 모드에서도 같은 색을 유지합니다.
+
+<Canvas of={GraphicStories.Library} />
+
+```tsx
+import { Graphic, Empty } from "pax-def";
+
+<Empty title="결제 내역이 없어요" action={…} />
+<Graphic name="wallet" size={80} title="지갑" />
+```

@@ -1,0 +1,27 @@
+.pd-slider { --pd-slider-pct: 0%; display: flex; align-items: center; gap: 12px; font-family: var(--pd-font-family); color: var(--pd-color-secondary-icon); }
+.pd-slider[data-disabled] { opacity: 0.4; }
+.pd-slider__value { min-width: 32px; text-align: right; font: var(--pd-title5); color: var(--pd-color-primary-text); font-variant-numeric: tabular-nums; }
+.pd-slider__wrap { position: relative; flex: 1; height: 28px; display: flex; align-items: center; }
+.pd-slider__ticks { position: absolute; left: 11px; right: 11px; display: flex; justify-content: space-between; pointer-events: none; }
+.pd-slider__tick { width: 4px; height: 4px; border-radius: 50%; background: var(--pd-color-unselected-control); }
+.pd-slider__input {
+  -webkit-appearance: none; appearance: none; width: 100%; height: 28px; margin: 0; background: transparent; cursor: pointer; position: relative;
+}
+.pd-slider__input:disabled { cursor: not-allowed; }
+.pd-slider__input::-webkit-slider-runnable-track {
+  height: 4px; border-radius: 2px;
+  background: linear-gradient(to right, var(--pd-color-accent) var(--pd-slider-pct), var(--pd-color-tertiary-background) var(--pd-slider-pct));
+}
+.pd-slider[data-type="discrete"] .pd-slider__input::-webkit-slider-runnable-track { background: var(--pd-color-tertiary-background); }
+.pd-slider__input::-moz-range-track { height: 4px; border-radius: 2px; background: var(--pd-color-tertiary-background); }
+.pd-slider__input::-moz-range-progress { height: 4px; border-radius: 2px; background: var(--pd-color-accent); }
+.pd-slider[data-type="discrete"] .pd-slider__input::-moz-range-progress { background: transparent; }
+.pd-slider__input::-webkit-slider-thumb {
+  -webkit-appearance: none; width: 22px; height: 22px; margin-top: -9px; border-radius: 50%;
+  background: #fff; border: 0; box-shadow: 0 1px 4px rgba(0, 0, 0, 0.3);
+}
+.pd-slider__input::-moz-range-thumb { width: 22px; height: 22px; border-radius: 50%; background: #fff; border: 0; box-shadow: 0 1px 4px rgba(0, 0, 0, 0.3); }
+.pd-slider__input:focus-visible::-webkit-slider-thumb { box-shadow: var(--pd-focus-ring), 0 1px 4px rgba(0, 0, 0, 0.3); }
+.pd-slider__input:focus-visible::-moz-range-thumb { box-shadow: var(--pd-focus-ring); }
+.pd-slider[data-orientation="vertical"] { flex-direction: column-reverse; width: 28px; }
+.pd-slider[data-orientation="vertical"] .pd-slider__wrap { width: 200px; transform: rotate(-90deg); flex: none; margin: 86px 0; }

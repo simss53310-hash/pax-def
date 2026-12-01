@@ -1,0 +1,192 @@
+/* LDSM Rainbow Color — src/tokens/rainbow.ts 에서 생성. 부가 UI(배너·스토리·그래픽) 전용, 투명도 조정 금지 */
+:root {
+  --pd-rainbow-lime-100: #9DE693;
+  --pd-rainbow-lime-200: #8FDF81;
+  --pd-rainbow-lime-300: #79D279;
+  --pd-rainbow-lime-400: #6DE67B;
+  --pd-rainbow-lime-500: #5BDD6A;
+  --pd-rainbow-lime-510: #58DB67;
+  --pd-rainbow-lime-580: #4CC353;
+  --pd-rainbow-lime-600: #06C755;
+  --pd-rainbow-lime-700: #3D9E43;
+  --pd-rainbow-lime-750: #438643;
+  --pd-rainbow-lime-800: #1E6E1E;
+  --pd-rainbow-lime-900: #1F4D1F;
+
+  --pd-rainbow-light-green-300: #93EDBF;
+  --pd-rainbow-light-green-400: #64E8A4;
+  --pd-rainbow-light-green-500: #35DB80;
+  --pd-rainbow-light-green-600: #15BD66;
+  --pd-rainbow-light-green-700: #18A352;
+  --pd-rainbow-light-green-800: #187A41;
+  --pd-rainbow-light-green-900: #16592D;
+  --pd-rainbow-light-green-600p: #2A9C5B;
+  --pd-rainbow-light-green-500p: #4BB875;
+  --pd-rainbow-light-green-400p: #85C79B;
+  --pd-rainbow-light-green-300p: #BAD9C5;
+
+  --pd-rainbow-teal-300: #8EEDD9;
+  --pd-rainbow-teal-400: #5CE5C8;
+  --pd-rainbow-teal-500: #20D6BE;
+  --pd-rainbow-teal-600: #19BFA1;
+  --pd-rainbow-teal-700: #14A37B;
+  --pd-rainbow-teal-800: #137856;
+  --pd-rainbow-teal-900: #145E4E;
+  --pd-rainbow-teal-600p: #24967C;
+  --pd-rainbow-teal-500p: #46B897;
+  --pd-rainbow-teal-400p: #7CC9B0;
+  --pd-rainbow-teal-300p: #BAD9CF;
+
+  --pd-rainbow-cyan-300: #8CEDED;
+  --pd-rainbow-cyan-400: #5BE3DE;
+  --pd-rainbow-cyan-500: #26D1D1;
+  --pd-rainbow-cyan-600: #1CB8B8;
+  --pd-rainbow-cyan-700: #10A1A1;
+  --pd-rainbow-cyan-800: #107575;
+  --pd-rainbow-cyan-900: #155C5C;
+  --pd-rainbow-cyan-600p: #1F9399;
+  --pd-rainbow-cyan-500p: #41B6B9;
+  --pd-rainbow-cyan-400p: #7DCDCF;
+  --pd-rainbow-cyan-300p: #BDD9D9;
+
+  --pd-rainbow-light-blue-300: #90EAFC;
+  --pd-rainbow-light-blue-400: #60DEF7;
+  --pd-rainbow-light-blue-500: #11CDF2;
+  --pd-rainbow-light-blue-600: #00B8E5;
+  --pd-rainbow-light-blue-700: #0093C4;
+  --pd-rainbow-light-blue-800: #066A91;
+  --pd-rainbow-light-blue-900: #084F6B;
+  --pd-rainbow-light-blue-600p: #268CAD;
+  --pd-rainbow-light-blue-500p: #3FAFC9;
+  --pd-rainbow-light-blue-400p: #7FC6D6;
+  --pd-rainbow-light-blue-300p: #C1D8DE;
+
+  --pd-rainbow-sky-blue-300: #ABDCFF;
+  --pd-rainbow-sky-blue-400: #78CBFF;
+  --pd-rainbow-sky-blue-500: #40B6FF;
+  --pd-rainbow-sky-blue-600: #1A9CFF;
+  --pd-rainbow-sky-blue-700: #0279D4;
+  --pd-rainbow-sky-blue-800: #095796;
+  --pd-rainbow-sky-blue-900: #1C476B;
+  --pd-rainbow-sky-blue-600p: #3F84C4;
+  --pd-rainbow-sky-blue-500p: #5BA2DB;
+  --pd-rainbow-sky-blue-400p: #8FBEE3;
+  --pd-rainbow-sky-blue-300p: #C5D6E3;
+
+  --pd-rainbow-blue-300: #C2D2FF;
+  --pd-rainbow-blue-400: #96B2FF;
+  --pd-rainbow-blue-500: #638DFF;
+  --pd-rainbow-blue-600: #4D73FF;
+  --pd-rainbow-blue-700: #2F59CC;
+  --pd-rainbow-blue-800: #2D4796;
+  --pd-rainbow-blue-900: #32457A;
+  --pd-rainbow-blue-600p: #4E73CC;
+  --pd-rainbow-blue-500p: #658EE1;
+  --pd-rainbow-blue-400p: #9FB6EC;
+  --pd-rainbow-blue-300p: #CCD3E5;
+
+  --pd-rainbow-indigo-300: #CACAFC;
+  --pd-rainbow-indigo-400: #A2A2FC;
+  --pd-rainbow-indigo-500: #7979F7;
+  --pd-rainbow-indigo-600: #5F5FED;
+  --pd-rainbow-indigo-700: #4545D1;
+  --pd-rainbow-indigo-800: #3D389C;
+  --pd-rainbow-indigo-900: #383878;
+  --pd-rainbow-indigo-600p: #5F5FBA;
+  --pd-rainbow-indigo-500p: #7979D9;
+  --pd-rainbow-indigo-400p: #A6A6ED;
+  --pd-rainbow-indigo-300p: #CFCFE5;
+
+  --pd-rainbow-deep-purple-300: #D4C4F5;
+  --pd-rainbow-deep-purple-400: #BD9FF5;
+  --pd-rainbow-deep-purple-500: #A17DF5;
+  --pd-rainbow-deep-purple-600: #8556E3;
+  --pd-rainbow-deep-purple-700: #6B3CC9;
+  --pd-rainbow-deep-purple-800: #532F99;
+  --pd-rainbow-deep-purple-900: #47346B;
+  --pd-rainbow-deep-purple-600p: #7956B0;
+  --pd-rainbow-deep-purple-500p: #9473D6;
+  --pd-rainbow-deep-purple-400p: #B59FE8;
+  --pd-rainbow-deep-purple-300p: #D3CCE5;
+
+  --pd-rainbow-purple-300: #EDC8F7;
+  --pd-rainbow-purple-400: #DD9CF7;
+  --pd-rainbow-purple-500: #CE7AF0;
+  --pd-rainbow-purple-600: #C355D9;
+  --pd-rainbow-purple-700: #AF36C7;
+  --pd-rainbow-purple-800: #762D85;
+  --pd-rainbow-purple-900: #562E5E;
+  --pd-rainbow-purple-600p: #81529E;
+  --pd-rainbow-purple-500p: #A771C9;
+  --pd-rainbow-purple-400p: #C89BE0;
+  --pd-rainbow-purple-300p: #DBCCE3;
+
+  --pd-rainbow-magenta-300: #FCCAE7;
+  --pd-rainbow-magenta-400: #FF9CCD;
+  --pd-rainbow-magenta-500: #FF70B0;
+  --pd-rainbow-magenta-600: #F74397;
+  --pd-rainbow-magenta-700: #DE2C7F;
+  --pd-rainbow-magenta-800: #BF0659;
+  --pd-rainbow-magenta-900: #8A0E46;
+  --pd-rainbow-magenta-600p: #C74A82;
+  --pd-rainbow-magenta-500p: #E569A0;
+  --pd-rainbow-magenta-400p: #ED91BC;
+  --pd-rainbow-magenta-300p: #EBCCDD;
+
+  --pd-rainbow-red-300: #FCC5CB;
+  --pd-rainbow-red-400: #FF96A3;
+  --pd-rainbow-red-500: #FF697A;
+  --pd-rainbow-red-600: #FF334B;
+  --pd-rainbow-red-700: #E5172F;
+  --pd-rainbow-red-800: #C9162B;
+  --pd-rainbow-red-900: #85101E;
+  --pd-rainbow-red-600p: #D44652;
+  --pd-rainbow-red-500p: #EB6570;
+  --pd-rainbow-red-400p: #F68A94;
+  --pd-rainbow-red-300p: #F2CED2;
+
+  --pd-rainbow-orange-300: #FFCFBF;
+  --pd-rainbow-orange-400: #FFA182;
+  --pd-rainbow-orange-500: #FF875C;
+  --pd-rainbow-orange-600: #FF6F36;
+  --pd-rainbow-orange-700: #FF5E1F;
+  --pd-rainbow-orange-800: #F24500;
+  --pd-rainbow-orange-900: #C43100;
+  --pd-rainbow-orange-600p: #E35F42;
+  --pd-rainbow-orange-500p: #F5765D;
+  --pd-rainbow-orange-400p: #FA9E7F;
+  --pd-rainbow-orange-300p: #FAD3C5;
+
+  --pd-rainbow-amber-300: #FFF9CC;
+  --pd-rainbow-amber-400: #FFEB94;
+  --pd-rainbow-amber-500: #FFD86B;
+  --pd-rainbow-amber-600: #FFC53D;
+  --pd-rainbow-amber-700: #FCB321;
+  --pd-rainbow-amber-800: #FA9E1E;
+  --pd-rainbow-amber-900: #F77911;
+  --pd-rainbow-amber-600p: #F7821B;
+  --pd-rainbow-amber-500p: #FFB55D;
+  --pd-rainbow-amber-400p: #FFDD80;
+  --pd-rainbow-amber-300p: #FFE8C2;
+
+  --pd-rainbow-yellow-300: #FDFFE5;
+  --pd-rainbow-yellow-400: #FBFFBF;
+  --pd-rainbow-yellow-500: #FDFF78;
+  --pd-rainbow-yellow-600: #FFFC33;
+  --pd-rainbow-yellow-700: #FFF200;
+  --pd-rainbow-yellow-800: #FFE500;
+  --pd-rainbow-yellow-900: #FFD900;
+  --pd-rainbow-yellow-600p: #FFDF6B;
+  --pd-rainbow-yellow-500p: #FFEA80;
+  --pd-rainbow-yellow-400p: #FFF8AB;
+  --pd-rainbow-yellow-300p: #FCFAD2;
+
+  --pd-rainbow-navy-400: #C8CFDC;
+  --pd-rainbow-navy-500: #98A0B3;
+  --pd-rainbow-navy-600: #707991;
+  --pd-rainbow-navy-700: #464F69;
+  --pd-rainbow-navy-800: #323B54;
+  --pd-rainbow-navy-850: #262F4A;
+  --pd-rainbow-navy-900: #202A43;
+
+}

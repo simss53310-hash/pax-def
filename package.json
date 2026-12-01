@@ -1,6 +1,6 @@
 {
   "name": "pax-def",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "LINE Design System for Messenger(LDSM)의 Foundation·Components·UX Guidelines를 React로 옮긴 디자인 시스템",
   "license": "Apache-2.0",
   "type": "module",

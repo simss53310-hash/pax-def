@@ -1,0 +1,23 @@
+/* FAB — 디자인 커스터마이즈 불가: 크기 1종, 색 2종(Green/White) */
+.pd-fab-anchor {
+  position: absolute; right: var(--pd-margin); bottom: var(--pd-margin); z-index: 20;
+  display: flex; flex-direction: column; align-items: flex-end; gap: 12px;
+}
+.pd-fab-anchor[data-above-nav] { bottom: calc(56px + var(--pd-margin)); }
+.pd-fab {
+  width: 56px; height: 56px; border-radius: 50%; border: 0; padding: 0; display: grid; place-items: center; flex: none;
+  background: var(--pd-color-accent); color: #fff; box-shadow: var(--pd-shadow-2); cursor: pointer;
+  transition: background var(--pd-duration-fast), transform var(--pd-duration-normal) var(--pd-easing);
+}
+.pd-fab[data-type="white"] { background: #fff; color: var(--pd-gray-900); }
+.pd-fab:active, .pd-fab[data-pressed] { background: var(--pd-color-accent-pressed); }
+.pd-fab[data-type="white"]:active, .pd-fab[data-type="white"][data-pressed] { background: var(--pd-gray-250); }
+.pd-fab:focus-visible { outline: none; box-shadow: var(--pd-focus-ring), var(--pd-shadow-2); }
+.pd-fab[aria-expanded="true"] > svg { transform: rotate(45deg); }
+.pd-fab > svg { transition: transform var(--pd-duration-normal) var(--pd-easing); }
+.pd-fab-item { display: flex; align-items: center; gap: 12px; animation: pd-fab-in var(--pd-duration-normal) var(--pd-easing) both; }
+.pd-fab-item .pd-fab { width: 48px; height: 48px; margin-right: 4px; }
+.pd-fab-item__label { font: var(--pd-title5); color: #fff; text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3); }
+.pd-fab-scrim { position: absolute; inset: 0; background: var(--pd-color-dim); z-index: 19; animation: pd-fade var(--pd-duration-normal); }
+@keyframes pd-fab-in { from { opacity: 0; transform: translateY(8px); } }
+@keyframes pd-fade { from { opacity: 0; } }

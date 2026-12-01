@@ -1,6 +1,8 @@
 import "./styles.css";
 
 export { pressedColor } from "./utils/pressedColor";
+export { Graphic, graphicList, type GraphicName, type GraphicProps } from "./components/Graphic/Graphic";
+export { rainbow } from "./tokens/rainbow";
 export { Icon, iconNames, type IconName, type IconProps } from "./components/Icon/Icon";
 
 // Buttons
@@ -9,11 +11,14 @@ export { TextButton, type TextButtonProps } from "./components/TextButton/TextBu
 export { CapsuleButton, type CapsuleButtonProps } from "./components/CapsuleButton/CapsuleButton";
 export { IconButton, type IconButtonProps } from "./components/IconButton/IconButton";
 
+export { FAB, FABContainer, type FABProps, type FABContainerProps, type FABAction } from "./components/FAB/FAB";
+
 // Selection
 export { Checkbox, Checkmark, type CheckboxProps } from "./components/Checkbox/Checkbox";
 export { Radio, RadioGroup, type RadioProps, type RadioGroupProps } from "./components/Radio/Radio";
 export { Switch, type SwitchProps } from "./components/Switch/Switch";
 export { Chip, ChipGroup, type ChipProps, type ChipGroupProps } from "./components/Chip/Chip";
+export { Slider, type SliderProps } from "./components/Slider/Slider";
 
 // Inputs
 export { Input, type InputProps } from "./components/Input/Input";
@@ -26,6 +31,8 @@ export { Card, type CardProps } from "./components/Card/Card";
 export { List, ListItem, ListHeader, type ListProps, type ListItemProps, type ListHeaderProps } from "./components/List/List";
 export { Banner, type BannerProps } from "./components/Banner/Banner";
 export { Empty, type EmptyProps } from "./components/Empty/Empty";
+export { ImageGrid, type ImageGridProps, type ImageGridItem } from "./components/ImageGrid/ImageGrid";
+export { VideoPlayer, type VideoPlayerProps } from "./components/VideoPlayer/VideoPlayer";
 
 // Navigation
 export { Tabs, type TabsProps, type TabItem } from "./components/Tabs/Tabs";

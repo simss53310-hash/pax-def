@@ -1,0 +1,30 @@
+import { Meta } from "@storybook/blocks";
+import { Palette, Note } from "./components/DocBlocks";
+import { rainbow, rainbowNames } from "../tokens/rainbow";
+
+<Meta title="Foundations/Rainbow Color" />
+
+# Rainbow Color
+
+Rainbow Color는 배너 이미지, 스토리 UI처럼 **브랜드 경험에 직접 영향을 주지 않으면서** 다양한 색을 쓸 수 있는 부가 UI 요소에 씁니다.
+LINE 앱의 주요 컴포넌트에 쓰는 [Primary Color](?path=/docs/foundations-colors--docs)와는 구분해서 사용하세요.
+
+- 가이드 안의 색을 최대한 쓰되, 필요하면 새 색을 만들어 쓸 수 있습니다.
+- **어떤 색도 투명도를 조정하지 않습니다.** (투명 모노 색만 예외)
+- 패밀리 서비스는 LINE Colors에 없는 브랜드 색을 고를 수 있습니다. LINE Colors와 브랜드 색으로 새 Primary 세트를 만들거나, LINE 앱의 Primary 세트를 그대로 물려받아 씁니다.
+- `p`가 붙은 단계는 채도를 낮춘 변형입니다.
+
+```css
+.story-banner { background: var(--pd-rainbow-sky-blue-500); }
+.tag-food    { background: var(--pd-rainbow-amber-600p); }
+```
+
+{Object.entries(rainbow).map(([hue, steps]) => (
+  <Palette key={hue} name={rainbowNames[hue]} steps={steps.map(([s, hex]) => [s, hex, `--pd-rainbow-${hue}-${s}`])} />
+))}
+
+<Note>
+Rainbow의 Blue·Red 단계 번호는 Primary 팔레트와 값이 다를 수 있습니다(예: Rainbow Blue 600 <code>#4D73FF</code> / Primary Blue 600 <code>#4270ED</code>).
+주요 UI에는 항상 Primary 쪽 토큰(<code>--pd-blue-*</code>, 시맨틱 컬러)을 쓰세요.
+원문 표에서 Red의 마지막 단계가 "400p"로 두 번 적혀 있어, Pax Def에서는 다른 색상 계열과 맞춰 <code>300p</code>로 정리했습니다.
+</Note>

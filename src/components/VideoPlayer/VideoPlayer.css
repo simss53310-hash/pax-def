@@ -1,0 +1,22 @@
+.pd-video { position: relative; background: #000; overflow: hidden; color: #fff; font-family: var(--pd-font-family); }
+.pd-video[data-type="module"][data-layout="card"] { border-radius: var(--pd-radius-lg); margin: 0 var(--pd-margin); }
+.pd-video[data-type="module"] { aspect-ratio: 16 / 9; }
+.pd-video[data-type="fullscreen"] { position: absolute; inset: 0; }
+.pd-video:fullscreen { aspect-ratio: auto; border-radius: 0; margin: 0; }
+.pd-video__media { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
+.pd-video__controls { position: absolute; inset: 0; display: grid; grid-template-rows: auto 1fr auto; transition: opacity var(--pd-duration-normal); background: linear-gradient(rgba(0,0,0,.45), transparent 30%, transparent 65%, rgba(0,0,0,.55)); }
+.pd-video[data-hidden] .pd-video__controls { opacity: 0; pointer-events: none; }
+.pd-video__top { display: flex; align-items: center; gap: 4px; padding: 6px; }
+.pd-video__title { flex: 1; min-width: 0; display: flex; align-items: center; gap: 8px; font: var(--pd-title5); }
+.pd-video__title span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.pd-video__center { display: grid; place-items: center; }
+.pd-video__play { width: 56px; height: 56px; border-radius: 50%; border: 0; background: rgba(0, 0, 0, 0.4); color: #fff; display: grid; place-items: center; cursor: pointer; }
+.pd-video__play:focus-visible, .pd-video .pd-icon-button:focus-visible { outline: none; box-shadow: var(--pd-focus-ring); }
+.pd-video__bottom { display: flex; align-items: center; gap: 10px; padding: 0 6px 6px 12px; font: var(--pd-weight-medium) 12px/1 var(--pd-font-family); font-variant-numeric: tabular-nums; }
+.pd-video__track { flex: 1; -webkit-appearance: none; appearance: none; height: 20px; background: transparent; cursor: pointer; --p: 0%; }
+.pd-video__track::-webkit-slider-runnable-track { height: 3px; border-radius: 2px; background: linear-gradient(to right, #fff var(--p), rgba(255,255,255,.35) var(--p)); }
+.pd-video__track::-webkit-slider-thumb { -webkit-appearance: none; width: 12px; height: 12px; margin-top: -4.5px; border-radius: 50%; background: #fff; }
+.pd-video__track::-moz-range-track { height: 3px; background: rgba(255,255,255,.35); }
+.pd-video__track::-moz-range-progress { height: 3px; background: #fff; }
+.pd-video__track::-moz-range-thumb { width: 12px; height: 12px; border: 0; border-radius: 50%; background: #fff; }
+.pd-video .pd-icon-button { color: #fff; }

@@ -1,6 +1,7 @@
 @import "./tokens/primitive.css";
 @import "./tokens/typography.css";
 @import "./tokens/semantic.css";
+@import "./tokens/rainbow.css";
 @import "./components/BoxButton/BoxButton.css";
 @import "./components/TextButton/TextButton.css";
 @import "./components/CapsuleButton/CapsuleButton.css";
@@ -28,6 +29,10 @@
 @import "./components/Tooltip/Tooltip.css";
 @import "./components/Popup/Popup.css";
 @import "./components/BottomSheet/BottomSheet.css";
+@import "./components/FAB/FAB.css";
+@import "./components/Slider/Slider.css";
+@import "./components/ImageGrid/ImageGrid.css";
+@import "./components/VideoPlayer/VideoPlayer.css";
 
 .pd-root, [data-theme] {
   font-family: var(--pd-font-family);

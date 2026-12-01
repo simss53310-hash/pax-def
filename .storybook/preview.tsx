@@ -11,8 +11,8 @@ const preview: Preview = {
       storySort: {
         order: [
           "Getting Started", ["Introduction", "Installation", "Contributing"],
-          "Foundations", ["Colors", "Semantic Colors", "Color Contrast", "Typography", "Layout", "Iconography"],
-          "Components", ["Icon", "Buttons", "Selection", "Inputs", "Data Display", "Navigation", "Feedback", "Overlay"],
+          "Foundations", ["Colors", "Rainbow Color", "Semantic Colors", "Color Contrast", "Typography", "Layout", "Iconography", "Graphic", "Character"],
+          "Components", ["Icon", "Graphic", "Buttons", "Selection", "Inputs", "Data Display", "Navigation", "Feedback", "Overlay"],
           "UX Guidelines", ["Confirmation", "Delete", "Selection", "Feedback", "Modal", "Navigation", "Share"],
           "Case Studies",
         ],

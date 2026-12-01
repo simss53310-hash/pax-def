@@ -8,8 +8,8 @@
 
 | 영역 | 내용 |
 | --- | --- |
-| **Foundations** | LINE Color Palette 실제 값(Green·Gray·Blue·Navy·Red), 투명도 규칙, pressed/disabled 자동 규칙, Semantic Colors(라이트/다크), 대비 기준, LDSM 타입 스케일, 16 마진·컬럼 그리드, 아이콘 규칙 |
-| **Components (28)** | Box/Text/Capsule/Icon Button · Checkbox(Numbered)/Radio/Switch/Chips · Input/Search Bar · Profile/Badge/Card/List/List Header/Banner/Empty · Tabs/Top/Bottom Navigation/Pagination · Spinner/Progress/Toast/Snackbar/Tooltip · Popup/Bottom Sheet · Icon |
+| **Foundations** | LINE Color Palette 실제 값(Green·Gray·Blue·Navy·Red), Rainbow Color 16계열, 투명도 규칙, pressed/disabled 자동 규칙, Semantic Colors(라이트/다크), 대비 기준, LDSM 타입 스케일, 16 마진·컬럼 그리드, 아이콘 규칙, Graphic·Character 원칙 |
+| **Components (33)** | Box/Text/Capsule/Icon Button · FAB · Checkbox(Numbered)/Radio/Switch/Chips/Slider · Input/Search Bar · Profile/Badge/Card/List/List Header/Banner/Empty/Image Grid/Video Player · Tabs/Top/Bottom Navigation/Pagination · Spinner/Progress/Toast/Snackbar/Tooltip · Popup/Bottom Sheet · Icon · Graphic |
 | **UX Guidelines** | Confirmation, Delete, Selection, Feedback, Modal, Navigation, Share — 인터랙티브 예시 포함 |
 | **Case Studies** | 컴포넌트로 조합한 홈·채팅 목록·채팅방 화면 |
 
