@@ -1,0 +1,18 @@
+import { Meta } from "@storybook/blocks";
+import { Phone } from "../components/DocBlocks";
+import { HomeScreen } from "./Screens";
+
+<Meta title="Case Studies/Home" />
+
+# Home
+
+홈 탭은 사용자의 프로필과 친구 목록, 여러 서비스로 가는 입구를 한눈에 보여주는 **대시보드**입니다.
+
+<Phone><HomeScreen /></Phone>
+
+| 영역 | 컴포넌트 | 포인트 |
+| --- | --- | --- |
+| 상단 | [Profile](?path=/docs/components-data-display-profile--docs), [Icon Button](?path=/docs/components-buttons-icon-button--docs) | 프로필을 상단 바에 두어 가운데 공간을 콘텐츠에 씁니다. |
+| 서비스 추천 | [Card](?path=/docs/components-data-display-card--docs) | 2 Column 그리드(거터 9) |
+| 친구 목록 | [List](?path=/docs/components-data-display-list--docs), List Header | 헤더 오른쪽 버튼으로 이동·필터·펼치기를 제공합니다. |
+| 하단 | [Bottom Navigation](?path=/docs/components-navigation-bottom-navigation--docs) | 5개의 최상위 목적지 |

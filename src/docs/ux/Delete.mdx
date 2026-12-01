@@ -1,0 +1,19 @@
+import { Meta } from "@storybook/blocks";
+import { DeleteDemo } from "../components/UxDemos";
+
+<Meta title="UX Guidelines/Delete" />
+
+# Delete
+
+삭제는 기존 대상을 없애는 행동입니다. 삭제 후에는 되돌리기 어려우므로, 그 사실을 알리고 **확인을 받은 뒤** 진행하는 것을 권장합니다.
+확인 방법은 대상의 **중요도와 상태**에 따라 고릅니다.
+
+| 방법 | 언제 | 컴포넌트 |
+| --- | --- | --- |
+| Dialog popup | 중요한 콘텐츠를 삭제할 때. 무엇이 삭제되는지와 **복구할 수 없다는 사실**을 화면 중앙에서 분명히 알립니다. | [Popup](?path=/docs/components-overlay-popup--docs) (Solid Red 버튼) |
+| Action sheet | 삭제할 대상을 화면에서 **직접 확인**해야 할 때. 하단에 나타나 콘텐츠를 가리지 않습니다. | [Bottom Sheet](?path=/docs/components-overlay-bottom-sheet--docs) |
+| Toast overlay | 덜 중요한 콘텐츠. 별도 확인 없이 결과만 알려줍니다. | [Toast](?path=/docs/components-feedback-toast-overlay--docs) |
+
+<DeleteDemo />
+
+파괴적 액션 버튼은 빨간색(Solid Red)을 쓰고, 가로 배치일 때 오른쪽에 둡니다. 빨간 버튼은 사용자가 실수가 아닌지 한 번 더 생각하게 합니다.

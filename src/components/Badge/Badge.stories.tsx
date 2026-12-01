@@ -1,34 +1,30 @@
 import type { Meta, StoryObj } from "@storybook/react";
-import { Badge } from "./Badge";
+import { Badge, BadgeAnchor } from "./Badge";
+import { Icon } from "../Icon/Icon";
 
 const meta = {
-  title: "Components/Badge",
+  title: "Components/Data Display/Badge",
   component: Badge,
   tags: ["autodocs"],
-  args: { children: "NEW" },
+  args: { count: 3 },
 } satisfies Meta<typeof Badge>;
 export default meta;
 type Story = StoryObj<typeof meta>;
 
-const tones = ["neutral", "brand", "negative", "info", "warning"] as const;
-
-export const Default: Story = { args: { tone: "brand" } };
-export const Tones: Story = {
-  render: (a) => (
-    <div style={{ display: "grid", gap: 12 }}>
-      <div style={{ display: "flex", gap: 8 }}>{tones.map((t) => <Badge key={t} {...a} tone={t}>{t}</Badge>)}</div>
-      <div style={{ display: "flex", gap: 8 }}>{tones.map((t) => <Badge key={t} {...a} tone={t} variant="solid">{t}</Badge>)}</div>
-    </div>
-  ),
-};
-export const Count: Story = {
+export const Count: Story = {};
+export const Types: Story = {
   render: () => (
-    <div style={{ display: "flex", gap: 8 }}>
-      <Badge count={3} tone="negative" />
-      <Badge count={42} tone="negative" />
-      <Badge count={128} tone="negative" />
-      <Badge count={7} tone="brand" />
+    <div style={{ display: "flex", gap: 12, alignItems: "center" }}>
+      <Badge count={1} /><Badge count={28} /><Badge count={1200} /><Badge isNew /><Badge dot /><Badge count={5} tone="green" /><Badge count={5} tone="gray" />
     </div>
   ),
 };
-export const Pill: Story = { args: { shape: "pill", tone: "info", children: "공식 계정" } };
+export const OnIcon: Story = {
+  render: () => (
+    <div style={{ display: "flex", gap: 28, color: "var(--pd-color-primary-icon)" }}>
+      <BadgeAnchor badge={<Badge count={12} />}><Icon name="chat" size={28} /></BadgeAnchor>
+      <BadgeAnchor badge={<Badge dot />}><Icon name="bell" size={28} /></BadgeAnchor>
+      <BadgeAnchor badge={<Badge isNew />}><Icon name="news" size={28} /></BadgeAnchor>
+    </div>
+  ),
+};

@@ -1,17 +1,37 @@
 @import "./tokens/primitive.css";
+@import "./tokens/typography.css";
 @import "./tokens/semantic.css";
-@import "./components/Button/Button.css";
-@import "./components/Input/Input.css";
-@import "./components/Badge/Badge.css";
+@import "./components/BoxButton/BoxButton.css";
+@import "./components/TextButton/TextButton.css";
+@import "./components/CapsuleButton/CapsuleButton.css";
+@import "./components/IconButton/IconButton.css";
 @import "./components/Checkbox/Checkbox.css";
+@import "./components/Radio/Radio.css";
 @import "./components/Switch/Switch.css";
-@import "./components/Tabs/Tabs.css";
-@import "./components/Avatar/Avatar.css";
+@import "./components/Chip/Chip.css";
+@import "./components/Input/Input.css";
+@import "./components/SearchBar/SearchBar.css";
+@import "./components/Profile/Profile.css";
+@import "./components/Badge/Badge.css";
 @import "./components/Card/Card.css";
-@import "./components/Alert/Alert.css";
-@import "./components/Dialog/Dialog.css";
+@import "./components/List/List.css";
+@import "./components/Banner/Banner.css";
+@import "./components/Empty/Empty.css";
+@import "./components/Tabs/Tabs.css";
+@import "./components/TopNavigation/TopNavigation.css";
+@import "./components/BottomNavigation/BottomNavigation.css";
+@import "./components/Pagination/Pagination.css";
+@import "./components/Spinner/Spinner.css";
+@import "./components/Progress/Progress.css";
+@import "./components/Toast/Toast.css";
+@import "./components/Snackbar/Snackbar.css";
+@import "./components/Tooltip/Tooltip.css";
+@import "./components/Popup/Popup.css";
+@import "./components/BottomSheet/BottomSheet.css";
 
-.fd-root, [data-theme] {
-  font-family: var(--fd-font-family);
+.pd-root, [data-theme] {
+  font-family: var(--pd-font-family);
+  color: var(--pd-color-primary-text);
+  background: var(--pd-color-background);
   -webkit-font-smoothing: antialiased;
 }

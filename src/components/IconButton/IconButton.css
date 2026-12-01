@@ -1,0 +1,13 @@
+.pd-icon-button {
+  --pd-ib-size: 40px;
+  display: inline-grid; place-items: center; width: var(--pd-ib-size); height: var(--pd-ib-size);
+  border: 0; padding: 0; border-radius: var(--pd-radius-full); background: transparent;
+  color: var(--pd-color-primary-icon); cursor: pointer;
+}
+.pd-icon-button[data-size="small"] { --pd-ib-size: 32px; }
+.pd-icon-button[data-size="large"] { --pd-ib-size: 48px; }
+.pd-icon-button[data-variant="filled"] { background: var(--pd-color-secondary-background); }
+.pd-icon-button[data-variant="overlay"] { background: rgba(0, 0, 0, 0.4); color: #fff; }
+.pd-icon-button:active:not(:disabled) { background: var(--pd-color-highlight); }
+.pd-icon-button:focus-visible { outline: none; box-shadow: var(--pd-focus-ring); }
+.pd-icon-button:disabled { color: var(--pd-color-disabled-text); cursor: not-allowed; }

@@ -1,0 +1,7 @@
+.pd-progress { display: grid; gap: 6px; font: var(--pd-body4); color: var(--pd-color-tertiary-text); }
+.pd-progress__track { height: 4px; border-radius: var(--pd-radius-full); background: var(--pd-color-tertiary-background); overflow: hidden; }
+.pd-progress__bar { height: 100%; background: var(--pd-color-accent); border-radius: inherit; transition: width var(--pd-duration-normal) var(--pd-easing); }
+.pd-progress[data-indeterminate] .pd-progress__bar { width: 40% !important; animation: pd-indeterminate 1.2s var(--pd-easing) infinite; }
+@keyframes pd-indeterminate { from { transform: translateX(-100%); } to { transform: translateX(250%); } }
+.pd-progress-circle { display: inline-grid; place-items: center; position: relative; color: var(--pd-color-accent); }
+.pd-progress-circle__label { position: absolute; font: var(--pd-weight-bold) 11px/1 var(--pd-font-family); color: var(--pd-color-primary-text); }

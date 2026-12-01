@@ -1,0 +1,9 @@
+.pd-capsule-button {
+  display: inline-flex; align-items: center; gap: 4px; height: 36px; padding: 0 14px 0 16px;
+  border: 0; border-radius: var(--pd-radius-full); cursor: pointer;
+  font: var(--pd-title5); color: var(--pd-color-on-accent-text);
+  background: var(--pd-color-accent); box-shadow: var(--pd-shadow-2);
+}
+.pd-capsule-button[data-tone="white"] { background: var(--pd-color-elevated-background); color: var(--pd-color-primary-text); }
+.pd-capsule-button:active { filter: brightness(0.9); }
+.pd-capsule-button:focus-visible { outline: none; box-shadow: var(--pd-focus-ring), var(--pd-shadow-2); }

@@ -1,26 +1,29 @@
-import type { HTMLAttributes } from "react";
+import type { HTMLAttributes, ReactNode } from "react";
 import { cx } from "../../utils/cx";
 
 export interface BadgeProps extends HTMLAttributes<HTMLSpanElement> {
-  tone?: "neutral" | "brand" | "negative" | "info" | "warning";
-  variant?: "subtle" | "solid";
-  shape?: "rounded" | "pill";
-  /** 숫자 카운트 배지 (99 초과 시 99+) */
+  /** 새 메시지 수. max 초과 시 "max+" */
   count?: number;
+  /** 숫자 없이 점으로 표시 */
+  dot?: boolean;
+  /** N 배지 (새 기능/콘텐츠) */
+  isNew?: boolean;
+  tone?: "red" | "green" | "gray";
+  max?: number;
 }
 
-export function Badge({ tone = "neutral", variant = "subtle", shape = "rounded", count, className, children, ...rest }: BadgeProps) {
-  const isCount = typeof count === "number";
+/** 새 메시지·업데이트를 알리는 배지 */
+export function Badge({ count, dot, isNew, tone = "red", max = 999, className, ...rest }: BadgeProps) {
+  const label = dot ? undefined : isNew ? "N" : count !== undefined ? (count > max ? `${max}+` : String(count)) : undefined;
   return (
-    <span
-      className={cx("fd-badge", className)}
-      data-tone={tone}
-      data-variant={isCount ? "solid" : variant}
-      data-shape={shape}
-      data-count={isCount ? "" : undefined}
-      {...rest}
-    >
-      {isCount ? (count > 99 ? "99+" : count) : children}
+    <span className={cx("pd-badge", className)} data-tone={tone} data-dot={dot || undefined} data-new={isNew || undefined}
+      role="status" aria-label={dot ? "새 알림" : isNew ? "새로운 항목" : `${label}개`} {...rest}>
+      {label}
     </span>
   );
+}
+
+/** 아이콘 등에 배지를 겹쳐 표시 */
+export function BadgeAnchor({ children, badge }: { children: ReactNode; badge: ReactNode }) {
+  return <span className="pd-badge-anchor">{children}{badge}</span>;
 }

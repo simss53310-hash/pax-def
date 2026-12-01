@@ -4,35 +4,42 @@ import { Meta } from "@storybook/blocks";
 
 # Typography
 
-기본 서체는 **Pretendard**이며, 없을 경우 Noto Sans KR → 시스템 폰트 순으로 대체됩니다.
+LDSM은 **OS별 시스템 폰트**를 씁니다. 정해진 타입·크기·색으로 콘텐츠의 중요도를 구분하고, 전체 텍스트의 균형을 맞춥니다.
+웹에서는 `--pd-font-family`가 iOS(SF Pro, Apple SD Gothic Neo, Hiragino, PingFang, Thonburi) → Android(Roboto, Noto) 순으로 시스템 폰트를 고릅니다.
+
+## Type Scale
+
+정의된 스케일은 **권장값**입니다. 크기와 굵기는 자유롭게 조합할 수 있지만, **12보다 작은 크기는 쓰지 않습니다.**
 
 export const scale = [
-  ["32", "Display", 700], ["28", "Title 1", 700], ["24", "Title 2", 700], ["20", "Title 3", 700],
-  ["18", "Headline", 600], ["16", "Body 1", 400], ["15", "Body 2", 400], ["14", "Body 3", 400],
-  ["13", "Caption 1", 400], ["12", "Caption 2", 400], ["10", "Tiny", 500],
+  ["heading1", "Heading 1", "Heavy", 24, 800], ["heading2", "Heading 2", "Bold", 17, 700], ["heading3", "Heading 3", "Bold", 14, 700], ["heading4", "Heading 4", "Regular", 13, 400],
+  ["title1", "Title 1", "Bold", 23, 700], ["title2", "Title 2", "SemiBold · Bold", 19, 700], ["title3", "Title 3", "Medium · SemiBold", 16, 600], ["title4", "Title 4", "Medium · SemiBold", 15, 600], ["title5", "Title 5", "Medium · SemiBold", 14, 600],
+  ["body1", "Body 1", "Regular", 16, 400], ["body2", "Body 2", "Regular", 14, 400], ["body3", "Body 3", "Regular", 13, 400], ["body4", "Body 4", "Regular", 12, 400],
 ];
 
-<div style={{ border: "1px solid #E5E8EB", borderRadius: 12, overflow: "hidden", margin: "16px 0 32px" }}>
-  {scale.map(([size, name, weight]) => (
-    <div key={size} style={{ display: "flex", alignItems: "baseline", gap: 24, padding: "14px 20px", borderBottom: "1px solid #EFF1F4" }}>
-      <div style={{ width: 160, flex: "none", fontSize: 12, color: "#6B7684", fontFamily: "monospace" }}>--fd-font-size-{size}<br />{name} · {weight}</div>
-      <div style={{ fontSize: `${size}px`, fontWeight: weight, fontFamily: "Pretendard, 'Noto Sans KR', sans-serif", color: "#111" }}>세상을 잇는 메신저 Hello</div>
+<div style={{ border: "1px solid #EFEFEF", borderRadius: 12, overflow: "hidden", margin: "16px 0 32px", background: "#fff" }}>
+  {scale.map(([token, name, weight, size]) => (
+    <div key={token} style={{ display: "flex", alignItems: "baseline", gap: 24, padding: "14px 20px", borderBottom: "1px solid #F5F5F5" }}>
+      <div style={{ width: 190, flex: "none", fontSize: 12, color: "#777", lineHeight: 1.5 }}>
+        <b style={{ color: "#111" }}>{name}</b> · {size}<br />{weight}<br /><code>var(--pd-{token})</code>
+      </div>
+      <div style={{ font: `var(--pd-${token})`, color: "#111" }}>친구와 나누는 모든 순간 Hello</div>
     </div>
   ))}
 </div>
 
-## Font weight
+```css
+.title { font: var(--pd-title2); }
+```
 
-| Token | Value |
-| --- | --- |
-| `--fd-font-weight-regular` | 400 |
-| `--fd-font-weight-medium` | 500 |
-| `--fd-font-weight-semibold` | 600 |
-| `--fd-font-weight-bold` | 700 |
+## 역할
 
-## Line height
+- **Heading** — 화면에서 가장 큰 텍스트로, 중요한 정보를 빠르게 전달합니다.
+- **Title** — 리스트·카드·팝업의 제목. 화면 기본 위계와 별도로 컴포넌트 안의 위계를 만들 때 씁니다.
+- **Body** — 본문과 줄 단위 텍스트. 네 가지 크기를 제공합니다.
 
-| Token | Value | 용도 |
-| --- | --- | --- |
-| `--fd-line-height-tight` | 1.3 | 제목 |
-| `--fd-line-height-normal` | 1.5 | 본문 |
+## 다국어
+
+LINE은 영어·일본어·한국어·중국어·태국어를 지원합니다. 같은 UI라도 언어에 따라 단어와 문장 길이가 크게 달라지고,
+특히 **일본어와 태국어는 영어보다 길어질 수 있으므로** 버튼 라벨·탭·칩처럼 공간이 좁은 곳은 번역 길이를 고려해 배치하세요.
+(예: 버튼을 가로 배치할 때 라벨이 길어지면 세로 배치로 바꿉니다.)

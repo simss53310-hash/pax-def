@@ -10,18 +10,18 @@ const preview: Preview = {
     options: {
       storySort: {
         order: [
-          "Getting Started",
-          ["Introduction", "Installation", "Contributing"],
-          "Foundations",
-          ["Colors", "Typography", "Spacing & Radius", "Tokens"],
-          "Components",
+          "Getting Started", ["Introduction", "Installation", "Contributing"],
+          "Foundations", ["Colors", "Semantic Colors", "Color Contrast", "Typography", "Layout", "Iconography"],
+          "Components", ["Icon", "Buttons", "Selection", "Inputs", "Data Display", "Navigation", "Feedback", "Overlay"],
+          "UX Guidelines", ["Confirmation", "Delete", "Selection", "Feedback", "Modal", "Navigation", "Share"],
+          "Case Studies",
         ],
       },
     },
   },
   globalTypes: {
     theme: {
-      description: "Color theme",
+      description: "Color mode",
       toolbar: {
         title: "Theme",
         icon: "mirror",
@@ -35,17 +35,11 @@ const preview: Preview = {
   },
   initialGlobals: { theme: "light" },
   decorators: [
-    (Story, ctx) => {
-      const mode = ctx.globals.theme ?? "light";
-      return (
-        <div
-          data-theme={mode}
-          style={{ background: "var(--fd-color-bg)", color: "var(--fd-color-fg)", padding: 24, borderRadius: 8 }}
-        >
-          <Story />
-        </div>
-      );
-    },
+    (Story, ctx) => (
+      <div data-theme={ctx.globals.theme ?? "light"} style={{ padding: 24, borderRadius: 8 }}>
+        <Story />
+      </div>
+    ),
   ],
 };
 export default preview;

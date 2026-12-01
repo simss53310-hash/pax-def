@@ -1,0 +1,47 @@
+import { Meta } from "@storybook/blocks";
+import { LayoutDemo } from "./components/FoundationDemos";
+
+<Meta title="Foundations/Layout" />
+
+# Layout
+
+모든 화면과 컴포넌트 사이의 마진과 간격을 정의합니다.
+
+## Margin
+
+- 모든 화면은 좌우 **16** 공통 마진을 씁니다. → `--pd-margin`
+- 카드 안쪽 구조에도 좌우 16 마진을 씁니다.
+
+## Column
+
+| 타입 | 컬럼 너비(375 기준) | 거터 | 마진 | 토큰 |
+| --- | --- | --- | --- | --- |
+| 2 Column | 167 | 9 | 16 | `--pd-gutter-2col` |
+| 3 Column | 109 | 8 | 16 | `--pd-gutter-3col` |
+| 4 Column | 82 | 5 | 16 | `--pd-gutter-4col` |
+
+<LayoutDemo />
+
+## 해상도가 바뀔 때
+
+거터는 그대로 두고 **컬럼 수를 늘립니다.** 컬럼 너비는 같은 비율을 유지합니다.
+
+```css
+.grid {
+  display: grid;
+  gap: var(--pd-gutter-3col);
+  padding: 0 var(--pd-margin);
+  grid-template-columns: repeat(auto-fill, minmax(109px, 1fr));
+}
+```
+
+## Spacing & Radius
+
+| 토큰 | 값 | | 토큰 | 값 |
+| --- | --- | --- | --- | --- |
+| `--pd-space-1` | 2 | | `--pd-radius-xs` | 4 |
+| `--pd-space-2` | 4 | | `--pd-radius-sm` | 6 |
+| `--pd-space-3` | 8 | | `--pd-radius-md` | 8 |
+| `--pd-space-4` | 12 | | `--pd-radius-lg` | 12 |
+| `--pd-space-5` | 16 | | `--pd-radius-xl` | 16 |
+| `--pd-space-6` ~ `9` | 20 / 24 / 32 / 40 | | `--pd-radius-full` | 9999 |

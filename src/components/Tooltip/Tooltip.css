@@ -1,0 +1,16 @@
+.pd-tooltip-anchor { position: relative; display: inline-flex; }
+.pd-tooltip {
+  position: absolute; z-index: 10; left: 50%; transform: translateX(-50%); width: max-content; max-width: 240px;
+  padding: 8px 12px; border-radius: var(--pd-radius-md); background: var(--pd-color-tooltip-background); color: #fff;
+  font: var(--pd-weight-medium) 13px/1.4 var(--pd-font-family); box-shadow: var(--pd-shadow-1);
+  display: flex; align-items: flex-start; gap: 6px; animation: pd-tip-in var(--pd-duration-normal) var(--pd-easing);
+}
+.pd-tooltip[data-tone="dark"] { background: var(--pd-gray-800); }
+.pd-tooltip[data-placement="top"] { bottom: calc(100% + 10px); }
+.pd-tooltip[data-placement="bottom"] { top: calc(100% + 10px); }
+.pd-tooltip::after { content: ""; position: absolute; left: 50%; margin-left: -6px; border: 6px solid transparent; }
+.pd-tooltip[data-placement="top"]::after { top: 100%; border-top-color: var(--pd-tip-bg, var(--pd-color-tooltip-background)); }
+.pd-tooltip[data-placement="bottom"]::after { bottom: 100%; border-bottom-color: var(--pd-tip-bg, var(--pd-color-tooltip-background)); }
+.pd-tooltip[data-tone="dark"] { --pd-tip-bg: var(--pd-gray-800); }
+.pd-tooltip__close { border: 0; background: transparent; color: inherit; padding: 0; cursor: pointer; opacity: 0.8; display: inline-flex; }
+@keyframes pd-tip-in { from { opacity: 0; } }

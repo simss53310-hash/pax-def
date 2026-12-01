@@ -1,0 +1,16 @@
+/* LDSM Type Scale (권장값, 12 미만은 사용하지 않음) */
+:root {
+  --pd-heading1: var(--pd-weight-heavy) 24px/1.3 var(--pd-font-family);
+  --pd-heading2: var(--pd-weight-bold) 17px/1.35 var(--pd-font-family);
+  --pd-heading3: var(--pd-weight-bold) 14px/1.4 var(--pd-font-family);
+  --pd-heading4: var(--pd-weight-regular) 13px/1.4 var(--pd-font-family);
+  --pd-title1: var(--pd-weight-bold) 23px/1.3 var(--pd-font-family);
+  --pd-title2: var(--pd-weight-bold) 19px/1.35 var(--pd-font-family);
+  --pd-title3: var(--pd-weight-semibold) 16px/1.4 var(--pd-font-family);
+  --pd-title4: var(--pd-weight-semibold) 15px/1.4 var(--pd-font-family);
+  --pd-title5: var(--pd-weight-semibold) 14px/1.4 var(--pd-font-family);
+  --pd-body1: var(--pd-weight-regular) 16px/1.5 var(--pd-font-family);
+  --pd-body2: var(--pd-weight-regular) 14px/1.5 var(--pd-font-family);
+  --pd-body3: var(--pd-weight-regular) 13px/1.5 var(--pd-font-family);
+  --pd-body4: var(--pd-weight-regular) 12px/1.5 var(--pd-font-family);
+}

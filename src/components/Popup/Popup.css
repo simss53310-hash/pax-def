@@ -1,0 +1,24 @@
+.pd-popup {
+  width: 280px; max-width: calc(100vw - 2 * var(--pd-margin) * 2); padding: 0; border: 0; overflow: hidden;
+  border-radius: var(--pd-radius-lg); background: var(--pd-color-elevated-background); color: var(--pd-color-primary-text);
+  font-family: var(--pd-font-family);
+}
+.pd-popup::backdrop { background: var(--pd-color-dim); }
+.pd-popup[open] { animation: pd-pop-in var(--pd-duration-normal) var(--pd-easing); }
+@keyframes pd-pop-in { from { opacity: 0; transform: scale(0.95); } }
+.pd-popup__image { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.pd-popup__content { display: grid; gap: 8px; padding: 24px 20px 20px; text-align: center; }
+.pd-popup__title { margin: 0; font: var(--pd-title3); font-weight: var(--pd-weight-bold); }
+.pd-popup__desc { margin: 0; font: var(--pd-body2); color: var(--pd-color-secondary-text); white-space: pre-line; }
+.pd-popup__option { display: flex; justify-content: center; padding-top: 4px; }
+.pd-popup__actions { display: flex; gap: 8px; padding: 0 16px 16px; }
+.pd-popup__actions > * { flex: 1; }
+.pd-popup[data-type="vertical"] .pd-popup__actions { flex-direction: column; }
+/* Simple 타입: 구분선 있는 텍스트 버튼 */
+.pd-popup[data-type="simple"] .pd-popup__actions { padding: 0; gap: 0; border-top: 1px solid var(--pd-color-separator); }
+.pd-popup__simple-btn { height: 48px; border: 0; background: transparent; font: var(--pd-title4); color: var(--pd-color-primary-text); cursor: pointer; }
+.pd-popup__simple-btn + .pd-popup__simple-btn { border-left: 1px solid var(--pd-color-separator); }
+.pd-popup__simple-btn[data-primary] { color: var(--pd-color-accent); font-weight: var(--pd-weight-bold); }
+.pd-popup__simple-btn[data-destructive] { color: var(--pd-color-destructive); font-weight: var(--pd-weight-bold); }
+.pd-popup__simple-btn:active { background: var(--pd-color-highlight); }
+.pd-popup__simple-btn:focus-visible { outline: none; box-shadow: inset var(--pd-focus-ring); }

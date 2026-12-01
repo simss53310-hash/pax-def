@@ -1,0 +1,22 @@
+import { Meta } from "@storybook/blocks";
+import { Phone } from "../components/DocBlocks";
+import { ChatsScreen, ChatRoomScreen } from "./Screens";
+
+<Meta title="Case Studies/Chats" />
+
+# Chats
+
+채팅 탭은 가장 자주 방문하는 화면으로, 주로 **List** 컴포넌트로 구성됩니다.
+
+<div style={{ display: "flex", gap: 24, flexWrap: "wrap", justifyContent: "center" }}>
+  <Phone><ChatsScreen /></Phone>
+  <Phone><ChatRoomScreen /></Phone>
+</div>
+
+| 영역 | 컴포넌트 | 포인트 |
+| --- | --- | --- |
+| 채팅 목록 | [List](?path=/story/components-data-display-list--chat-list), [Profile](?path=/docs/components-data-display-profile--docs), [Badge](?path=/docs/components-data-display-badge--docs) | 왼쪽 프로필로 1:1과 그룹 채팅을 구분하고, 오른쪽 배지로 새 메시지를 알립니다. |
+| 폴더 | [Tabs](?path=/docs/components-navigation-tabs--docs) | 채팅 목록을 탭으로 나눠 폴더처럼 씁니다. |
+| 공지·프로모션 | [Banner](?path=/docs/components-data-display-banner--docs) | 눈에 띄되 채팅방과 배지보다 튀지 않게, 오른쪽 위에 닫기 버튼을 둡니다. |
+| 채팅방 | [Capsule Button](?path=/docs/components-buttons-capsule-button--docs) | 새 메시지 위치로 이동합니다. 채팅방 피드백은 하단 입력창을 가리지 않도록 Top Snackbar를 씁니다. |
+| 공유 | [Bottom Sheet](?path=/story/components-overlay-bottom-sheet--share-module) | 대화 내용 공유는 하프 모달로 제공해 아래 화면과의 맥락을 유지합니다. |

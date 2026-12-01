@@ -1,0 +1,20 @@
+.pd-list { list-style: none; margin: 0; padding: 0; font-family: var(--pd-font-family); }
+.pd-list-header {
+  display: flex; align-items: center; justify-content: space-between; gap: 8px;
+  height: 40px; padding: 0 var(--pd-margin); font: var(--pd-heading3); color: var(--pd-color-secondary-text);
+}
+.pd-list-header__title { display: inline-flex; gap: 6px; align-items: baseline; }
+.pd-list-header__count { color: var(--pd-color-tertiary-text); font-weight: var(--pd-weight-regular); }
+.pd-list-item {
+  display: flex; align-items: center; gap: 12px; min-height: 56px; padding: 8px var(--pd-margin); box-sizing: border-box;
+  color: var(--pd-color-primary-text); text-decoration: none; background: transparent; width: 100%; border: 0; text-align: left; font: inherit;
+}
+.pd-list-item[data-size="large"] { min-height: 76px; }
+button.pd-list-item, a.pd-list-item { cursor: pointer; }
+button.pd-list-item:active, a.pd-list-item:active { background: var(--pd-color-highlight); }
+.pd-list-item:focus-visible { outline: none; box-shadow: inset var(--pd-focus-ring); }
+.pd-list-item__body { flex: 1; min-width: 0; display: grid; gap: 2px; }
+.pd-list-item__title { font: var(--pd-title4); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.pd-list-item__desc { font: var(--pd-body3); color: var(--pd-color-tertiary-text); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.pd-list-item__trailing { display: flex; flex-direction: column; align-items: flex-end; gap: 6px; flex: none; font: var(--pd-body4); color: var(--pd-color-tertiary-text); }
+.pd-list[data-divider] > li + li { border-top: 1px solid var(--pd-color-separator); }

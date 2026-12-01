@@ -1,0 +1,10 @@
+.pd-bottom-nav {
+  display: flex; height: 56px; padding-bottom: env(safe-area-inset-bottom);
+  border-top: 1px solid var(--pd-color-separator); background: var(--pd-color-background); font-family: var(--pd-font-family);
+}
+.pd-bottom-nav__item {
+  flex: 1; display: grid; justify-items: center; align-content: center; gap: 2px; border: 0; background: transparent; cursor: pointer;
+  color: var(--pd-color-secondary-icon); font: var(--pd-weight-medium) 10px/1.2 var(--pd-font-family);
+}
+.pd-bottom-nav__item[aria-current="page"] { color: var(--pd-color-primary-icon); font-weight: var(--pd-weight-bold); }
+.pd-bottom-nav__item:focus-visible { outline: none; box-shadow: inset var(--pd-focus-ring); }

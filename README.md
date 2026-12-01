@@ -1,19 +1,17 @@
 # Pax Def
 
-> LINE Design System의 원칙에서 영감을 받은 **3단계 토큰 + React** 디자인 시스템
+> LINE Design System for Messenger(LDSM)의 **Foundation · Components · UX Guidelines · Case Studies**를 React + Storybook으로 옮긴 디자인 시스템
 
-📖 **문서(Storybook):** `https://simss53310-hash.github.io/pax-def/?path=/docs/getting-started-introduction--docs`
+📖 **문서:** https://simss53310-hash.github.io/pax-def/?path=/docs/getting-started-introduction--docs
 
-## 특징
+## 무엇이 들어 있나
 
-- **3단계 토큰** — Primitive → Semantic → Component. CSS 변수 하나로 커스터마이즈
-- **다크 모드** — `data-theme="dark"` 한 줄
-- **접근성** — 키보드 탐색, `:focus-visible` 포커스 링, ARIA 속성 기본 제공
-- **의존성 없음** — React 외 런타임 의존성 0
-
-## 컴포넌트
-
-Button · Input · Badge · Checkbox · Switch · Tabs · Avatar · Card · Alert · Dialog
+| 영역 | 내용 |
+| --- | --- |
+| **Foundations** | LINE Color Palette 실제 값(Green·Gray·Blue·Navy·Red), 투명도 규칙, pressed/disabled 자동 규칙, Semantic Colors(라이트/다크), 대비 기준, LDSM 타입 스케일, 16 마진·컬럼 그리드, 아이콘 규칙 |
+| **Components (28)** | Box/Text/Capsule/Icon Button · Checkbox(Numbered)/Radio/Switch/Chips · Input/Search Bar · Profile/Badge/Card/List/List Header/Banner/Empty · Tabs/Top/Bottom Navigation/Pagination · Spinner/Progress/Toast/Snackbar/Tooltip · Popup/Bottom Sheet · Icon |
+| **UX Guidelines** | Confirmation, Delete, Selection, Feedback, Modal, Navigation, Share — 인터랙티브 예시 포함 |
+| **Case Studies** | 컴포넌트로 조합한 홈·채팅 목록·채팅방 화면 |
 
 ## 사용법
 
@@ -23,9 +21,24 @@ npm install github:simss53310-hash/pax-def
 
 ```tsx
 import "pax-def/styles.css";
-import { Button } from "pax-def";
+import { BoxButton, ButtonGroup } from "pax-def";
 
-<Button variant="primary">확인</Button>
+<ButtonGroup>
+  <BoxButton buttonType="outline-gray">취소</BoxButton>
+  <BoxButton buttonType="solid-red">삭제</BoxButton>
+</ButtonGroup>
+```
+
+다크 모드: 상위 요소에 `data-theme="dark"`.
+
+## 토큰 구조
+
+```
+src/tokens/
+├─ primitive.css   # Tier 1: LINE Color Palette, 레이아웃, 반경, 폰트
+├─ typography.css  # LDSM Type Scale (Heading/Title/Body)
+└─ semantic.css    # Tier 2: Semantic Colors (light / dark)
+src/components/<Name>/<Name>.css  # Tier 3: 컴포넌트 토큰
 ```
 
 ## 개발
@@ -34,34 +47,15 @@ import { Button } from "pax-def";
 npm install
 npm run storybook        # http://localhost:6006
 npm run build-storybook  # storybook-static/
-npm run build            # dist/ (라이브러리)
+npm run build            # dist/
 ```
 
-## GitHub Pages 배포
+`main`에 push하면 GitHub Actions가 Storybook을 GitHub Pages에 배포합니다.
 
-1. 이 저장소를 GitHub에 push 합니다.
-2. **Settings → Pages → Build and deployment → Source** 를 **GitHub Actions** 로 바꿉니다.
-3. `main` 브랜치에 push 할 때마다 `.github/workflows/deploy-storybook.yml` 이 Storybook을 빌드해 배포합니다.
+## 출처
 
-## 구조
-
-```
-src/
-├─ tokens/
-│  ├─ primitive.css   # Tier 1: 팔레트, 간격, 반경, 폰트
-│  └─ semantic.css    # Tier 2: 의도 + 다크 모드
-├─ components/<Name>/ # Tier 3: 컴포넌트 토큰 + TSX + 스토리
-├─ docs/              # Getting Started / Foundations MDX
-└─ index.ts
-```
-
-## 참고
-
-- [LINE Design System](https://designsystem.line.me/)
-- [LINE Engineering — LINE Design System 소개](https://engineering.linecorp.com/ko/blog/line-design-system)
-- [line/abc-def](https://github.com/line/abc-def)
-
-이 프로젝트는 LINE / LY Corporation과 무관한 개인 프로젝트입니다.
+수치와 가이드 원칙은 공개된 [LINE Design System](https://designsystem.line.me/LDSM/foundation/) 문서를 참고해 요약·재구성했습니다.
+이 프로젝트는 LINE / LY Corporation과 관계없는 개인 학습 프로젝트입니다.
 
 ## License
 

@@ -1,0 +1,7 @@
+.pd-pagination { display: inline-flex; align-items: center; gap: 6px; }
+.pd-pagination__dot { width: 6px; height: 6px; padding: 0; border: 0; border-radius: var(--pd-radius-full); background: var(--pd-color-unselected-control); cursor: pointer; transition: width var(--pd-duration-normal) var(--pd-easing), background var(--pd-duration-normal); }
+.pd-pagination__dot[aria-current="true"] { width: 16px; background: var(--pd-color-primary-text); }
+.pd-pagination[data-on-image] .pd-pagination__dot { background: rgba(255, 255, 255, 0.4); }
+.pd-pagination[data-on-image] .pd-pagination__dot[aria-current="true"] { background: #fff; }
+.pd-pagination__dot:focus-visible { outline: none; box-shadow: var(--pd-focus-ring); }
+.pd-pagination__count { padding: 3px 8px; border-radius: var(--pd-radius-full); background: rgba(0, 0, 0, 0.5); color: #fff; font: var(--pd-weight-medium) 12px/1.2 var(--pd-font-family); }

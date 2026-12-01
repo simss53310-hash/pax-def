@@ -1,16 +1,17 @@
-.fd-card {
-  --fd-card-padding: var(--fd-space-6);
-  --fd-card-radius: var(--fd-radius-xl);
-  --fd-card-bg: var(--fd-color-bg-elevated);
-  display: flex; flex-direction: column; gap: var(--fd-space-4);
-  padding: var(--fd-card-padding); border-radius: var(--fd-card-radius); background: var(--fd-card-bg);
-  font-family: var(--fd-font-family); color: var(--fd-color-fg);
+.pd-card {
+  display: flex; flex-direction: column; overflow: hidden; border-radius: var(--pd-radius-lg);
+  background: var(--pd-color-elevated-background); color: var(--pd-color-primary-text); font-family: var(--pd-font-family);
 }
-.fd-card[data-variant="outline"] { border: 1px solid var(--fd-color-border); }
-.fd-card[data-variant="elevated"] { box-shadow: var(--fd-shadow-2); }
-.fd-card[data-variant="filled"] { --fd-card-bg: var(--fd-color-bg-subtle); }
-.fd-card[data-interactive="true"] { cursor: pointer; transition: transform var(--fd-duration-fast), box-shadow var(--fd-duration-fast); }
-.fd-card[data-interactive="true"]:hover { transform: translateY(-2px); box-shadow: var(--fd-shadow-3); }
-.fd-card__title { margin: 0; font-size: var(--fd-font-size-18); font-weight: var(--fd-font-weight-bold); line-height: var(--fd-line-height-tight); }
-.fd-card__desc { margin: 0; font-size: var(--fd-font-size-14); color: var(--fd-color-fg-secondary); line-height: var(--fd-line-height-normal); }
-.fd-card__footer { display: flex; gap: var(--fd-space-3); margin-top: var(--fd-space-2); }
+.pd-card[data-variant="outlined"] { border: 1px solid var(--pd-color-separator); }
+.pd-card[data-variant="elevated"] { box-shadow: var(--pd-shadow-1); }
+.pd-card[data-variant="filled"] { background: var(--pd-color-secondary-background); }
+.pd-card[data-clickable] { cursor: pointer; }
+.pd-card[data-clickable]:active { background-image: linear-gradient(var(--pd-color-highlight), var(--pd-color-highlight)); }
+.pd-card[data-clickable]:focus-visible { outline: none; box-shadow: var(--pd-focus-ring); }
+.pd-card__media { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; background: var(--pd-color-tertiary-background); }
+.pd-card__body { display: grid; gap: 4px; padding: 14px var(--pd-margin) 16px; }
+.pd-card__eyebrow { font: var(--pd-body4); color: var(--pd-color-tertiary-text); }
+.pd-card__title { margin: 0; font: var(--pd-title4); }
+.pd-card__desc { margin: 0; font: var(--pd-body3); color: var(--pd-color-secondary-text); }
+.pd-card__footer { display: flex; gap: 8px; padding: 0 var(--pd-margin) 16px; }
+.pd-card__footer > * { flex: 1; }

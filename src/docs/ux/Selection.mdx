@@ -1,0 +1,41 @@
+import { Meta } from "@storybook/blocks";
+import { DoDont, Pair } from "../components/DocBlocks";
+import { SingleSelectDemo, MultiSelectDemo } from "../components/UxDemos";
+
+<Meta title="UX Guidelines/Selection" />
+
+# Selection
+
+선택은 목록에서 원하는 항목을 골라 작업을 마치는 과정입니다. 좋은 선택 UX는 **고를 수 있는 항목**과 **이미 고른 항목**을 분명히 구분해,
+사용자가 쉽게 파악하고 작업할 수 있게 합니다.
+
+| | 단일 선택 | 다중 선택 |
+| --- | --- | --- |
+| 선택 개수 | 1 | 1개 이상 |
+| 선택 항목 편집 영역 | 없음 | 확인·편집이 필요하면 제공 |
+| 컨트롤 | Radio button | Check button / 순서가 필요하면 Numbered button |
+
+## 단일 선택
+
+친구 목록처럼 성격이 같은 항목 중 하나를 고릅니다. 선택한 항목은 라디오 버튼으로 표시합니다.
+
+<SingleSelectDemo />
+
+## 다중 선택
+
+여러 항목을 고를 때 체크 버튼을 씁니다. 채팅방에 사진을 보낼 때처럼 **순서가 중요하면** [Numbered button](?path=/story/components-selection-checkbox--numbered)을 씁니다.
+
+- **전체 선택**을 제공하면 한 번에 모든 항목을 고를 수 있습니다.
+- **편집 영역**은 항목을 처음 고를 때 나타나며, 고른 항목을 보여주고 수정할 수 있게 합니다. 항목이 추가되면 애니메이션으로 알려줍니다.
+
+<MultiSelectDemo />
+
+## 선택 개수 표시
+
+선택 개수와 실행 버튼(CTA)은 **시각적 위계를 분리**해야 효과적으로 전달됩니다.
+
+<Pair>
+  <DoDont type="do">선택 개수는 제목에 숫자로, 실행 버튼은 내비게이션 오른쪽에 둡니다. (위 예시)</DoDont>
+  <DoDont type="do">사진 다중 선택에서는 그리드에 선택 순서를, 실행 버튼에는 개수를 배지로 표시합니다.</DoDont>
+  <DoDont type="dont">실행 버튼 바로 옆에 선택 개수를 같은 위계로 나란히 두지 않습니다.</DoDont>
+</Pair>

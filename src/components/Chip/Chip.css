@@ -1,0 +1,20 @@
+.pd-chip {
+  --pd-chip-height: 36px; --pd-chip-px: 14px; --pd-chip-font: var(--pd-title5);
+  display: inline-flex; align-items: center; gap: 6px; flex: none;
+  height: var(--pd-chip-height); padding: 0 var(--pd-chip-px); border-radius: var(--pd-radius-full);
+  font: var(--pd-chip-font); white-space: nowrap; cursor: pointer;
+  border: 1px solid transparent; background: var(--pd-color-secondary-background); color: var(--pd-color-primary-text);
+  transition: background var(--pd-duration-fast), border-color var(--pd-duration-fast);
+}
+.pd-chip[data-size="small"] { --pd-chip-height: 30px; --pd-chip-px: 12px; --pd-chip-font: var(--pd-weight-medium) 13px/1 var(--pd-font-family); }
+.pd-chip[data-has-image] { padding-left: 4px; }
+.pd-chip[data-variant="outlined"] { background: transparent; border-color: var(--pd-color-primary-border); }
+/* Filter: 선택 시 채움 / Choice: 선택 시 테두리 색 */
+.pd-chip[data-kind="filter"][aria-pressed="true"] { background: var(--pd-color-primary-text); color: var(--pd-color-background); border-color: transparent; }
+.pd-chip[data-kind="choice"][aria-checked="true"] { border-color: var(--pd-color-accent); color: var(--pd-color-accent); font-weight: var(--pd-weight-bold); }
+.pd-chip:active { filter: brightness(0.95); }
+.pd-chip:focus-visible { outline: none; box-shadow: var(--pd-focus-ring); }
+.pd-chip__img { width: 28px; height: 28px; border-radius: 50%; object-fit: cover; }
+.pd-chip[data-size="small"] .pd-chip__img { width: 22px; height: 22px; }
+.pd-chip-group { display: flex; gap: 8px; flex-wrap: wrap; }
+.pd-chip-group[data-scroll] { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding: 0 var(--pd-margin); margin: 0 calc(var(--pd-margin) * -1); }

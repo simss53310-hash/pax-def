@@ -1,37 +1,66 @@
 import { Meta } from "@storybook/blocks";
-import { Grid, Swatch, Palette } from "./components/DocBlocks";
+import { Palette, Note } from "./components/DocBlocks";
+import { PressedDemo } from "./components/FoundationDemos";
 
 <Meta title="Foundations/Colors" />
 
 # Colors
 
-브랜드 컬러는 **Forest Green `#06C755`** 입니다. 컬러는 원시 팔레트(Primitive)와 의미 기반 시맨틱 토큰(Semantic)으로 나뉘며,
-컴포넌트는 시맨틱 토큰만 사용합니다.
+LINE Color Palette는 일관된 브랜드 경험을 위한 표준 색상표입니다. 색은 **목적을 가지고** 써서, 서비스가 전하려는 메시지를 사용자가 분명히 이해하게 합니다.
+각 칸의 `L`은 흰 배경(#FFFFFF), `D`는 다크 배경(Gray 900 #111111)과의 대비입니다.
 
-## Primitive palette
+## Primary Color Palette
 
-<Palette name="Green" prefix="green" steps={[["50","#E6F9EE"],["100","#C2F0D4"],["200","#8FE3B1"],["300","#55D78A"],["400","#22CD6B"],["500","#06C755"],["600","#05B04B"],["700","#04913E"],["800","#037131"],["900","#024F22"]]} />
-<Palette name="Gray" prefix="gray" steps={[["0","#FFFFFF"],["50","#F7F8FA"],["100","#EFF1F4"],["200","#E5E8EB"],["300","#D1D6DB"],["400","#B0B8C1"],["500","#8B95A1"],["600","#6B7684"],["700","#4E5968"],["800","#333D4B"],["900","#191F28"],["1000","#111111"]]} />
-<Palette name="Red · Blue · Orange" prefix="red|blue|orange" steps={[["red 500","#FF334B"],["red 600","#E42939"],["blue 500","#2A7CFF"],["blue 600","#1B65E0"],["orange 500","#FF9500"],["orange 600","#E07F00"]]} />
+<Palette name="LINE Green" note="LINE 브랜드 색. 디스플레이 차이를 고려해 OS별로 정의되어 있습니다." steps={[["Green (iOS)", "#06C755", "--pd-green"], ["Green (Android)", "#4CC764", "--pd-green-android"]]} />
 
-## Semantic tokens
+<Palette name="LINE Gray" note="텍스트에는 기본적으로 500 이상을 씁니다(대비 3:1 이상). 400은 중요도가 가장 낮은 텍스트에만 제한적으로 씁니다." steps={[
+  ["White", "#FFFFFF"], ["100", "#FCFCFC"], ["150", "#F5F5F5"], ["200", "#EFEFEF"], ["250", "#E8E8E8"], ["300", "#DFDFDF"],
+  ["350", "#C8C8C8"], ["400", "#B7B7B7"], ["500", "#949494"], ["600", "#777777"], ["650", "#616161"], ["700", "#555555"],
+  ["750", "#3F3F3F"], ["770", "#383838"], ["800", "#2A2A2A"], ["850", "#1F1F1F"], ["870", "#1A1A1A"], ["900", "#111111"], ["Black", "#000000"],
+]} />
 
-<Grid min={160}>
-  <Swatch name="Brand" value="#06C755" token="--fd-color-brand" />
-  <Swatch name="Brand subtle" value="#E6F9EE" token="--fd-color-brand-subtle" />
-  <Swatch name="Foreground" value="#111111" token="--fd-color-fg" />
-  <Swatch name="Fg secondary" value="#4E5968" token="--fd-color-fg-secondary" />
-  <Swatch name="Fg tertiary" value="#8B95A1" token="--fd-color-fg-tertiary" />
-  <Swatch name="Background" value="#FFFFFF" token="--fd-color-bg" />
-  <Swatch name="Bg subtle" value="#F7F8FA" token="--fd-color-bg-subtle" />
-  <Swatch name="Border" value="#E5E8EB" token="--fd-color-border" />
-  <Swatch name="Negative" value="#FF334B" token="--fd-color-negative" />
-  <Swatch name="Info" value="#2A7CFF" token="--fd-color-info" />
-  <Swatch name="Warning" value="#FF9500" token="--fd-color-warning" />
-</Grid>
+<Palette name="LINE Blue" note="500: 버튼 배경, 큰 툴팁" steps={[["400", "#96B2FF"], ["500", "#638DFF"], ["600", "#4270ED"], ["700", "#2F59CC"]]} />
+
+<Palette name="LINE Navy" note="800: 검색바 · 850: Android 헤더 · 900: iOS 내비게이션 바" steps={[["400", "#C8CFDC"], ["500", "#98A0B3"], ["600", "#707991"], ["700", "#464F69"], ["800", "#323B54"], ["850", "#262F4A"], ["900", "#202A43"]]} />
+
+<Palette name="LINE Red" steps={[["400 (iOS)", "#FF334B", "--pd-red-400"]]} />
+
+## 투명도 규칙
+
+팔레트 색의 투명도는 원칙적으로 바꾸지 않습니다. **LINE White와 LINE Black만** 5% 단위로 조정할 수 있습니다.
+
+| 색 | 허용 | 용도 |
+| --- | --- | --- |
+| Black | 10% 이상 | 딤(dimmed) 효과 등 UI 요소. 텍스트에는 쓰지 않음 (disabled·placeholder 같은 특수 상태 제외) |
+| White | 70% 이상 | 이미지 위 텍스트·주요 아이콘 |
+| White | 40% 이상 | placeholder |
+| White | 15% 이상 | 버튼 배경 등 보조 UI |
+
+## Pressed 색 — 자동 규칙
+
+눌림(highlighted/pressed) 색은 디자이너가 따로 지정하지 않아도 코드에서 규칙으로 만듭니다. RGB를 HSV로 바꾼 뒤 **명도(Value)** 만 조정합니다.
+
+| 원래 명도 | 조정 |
+| --- | --- |
+| 32% 이하 | +45% |
+| 33% ~ 86% | −20% |
+| 87% 이상 | −35% |
+
+LINE White가 들어간 색에는 적용하지 않습니다. 자동 규칙으로 처리할 수 없는 경우(리스트의 더 밝은 하이라이트, 이미지 위 투명 버튼 등)는 시맨틱 컬러 키(`--pd-color-highlight`)로 처리합니다.
+
+<PressedDemo />
+
+## Disabled 색 — 자동 규칙
+
+- LINE White → **40% 투명도** (`--pd-color-on-accent-disabled-text`)
+- 그 외 모든 색 → **LINE Gray 900의 40%** (`--pd-color-disabled-text`)
+
+이 규칙은 **버튼 라벨에만** 자동 적용됩니다. 버튼 배경까지 회색으로 바꿔 상태를 강조하고 싶을 때만 별도로 지정합니다.
+[Box Button › States](?path=/story/components-buttons-box-button--states)에서 확인하세요.
 
 ## 사용 원칙
 
-- 브랜드 그린은 **가장 중요한 하나의 액션**에만 사용합니다.
-- 오류·삭제 등 되돌릴 수 없는 액션에는 `negative`를 사용합니다.
-- 텍스트는 `fg` → `fg-secondary` → `fg-tertiary` 순으로 위계를 표현합니다.
+<Note>
+버튼에는 LINE Green, LINE Red, LINE Gray 500 이상, LINE Blue 500 이상을 씁니다.
+빨강과 초록은 피드백 색으로 자주 쓰이지만, 적록색약 사용자에게는 구분이 어려우므로 색만으로 의미를 전달하지 마세요(아이콘·텍스트 병행).
+</Note>

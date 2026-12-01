@@ -1,98 +1,97 @@
 /* ───────── Tier 1 · Primitive ─────────
- * 원시 값(팔레트, 간격, 반경, 타이포). 컴포넌트에서 직접 참조하지 않습니다. */
+ * LDSM(LINE Design System for Messenger) Foundation의 Primary Color Palette 값.
+ * 원칙: 팔레트 색상의 투명도는 조정하지 않습니다 (White / Black 예외, 5% 단위).
+ * 컴포넌트에서 직접 참조하지 않습니다. */
 :root {
-  /* Green — Brand (Forest Green 계열) */
-  --fd-green-50: #E6F9EE;
-  --fd-green-100: #C2F0D4;
-  --fd-green-200: #8FE3B1;
-  --fd-green-300: #55D78A;
-  --fd-green-400: #22CD6B;
-  --fd-green-500: #06C755;
-  --fd-green-600: #05B04B;
-  --fd-green-700: #04913E;
-  --fd-green-800: #037131;
-  --fd-green-900: #024F22;
+  /* LINE Green — iOS 기준 / Android 기준 */
+  --pd-green: #06C755;
+  --pd-green-android: #4CC764;
 
-  /* Gray */
-  --fd-gray-0: #FFFFFF;
-  --fd-gray-50: #F7F8FA;
-  --fd-gray-100: #EFF1F4;
-  --fd-gray-200: #E5E8EB;
-  --fd-gray-300: #D1D6DB;
-  --fd-gray-400: #B0B8C1;
-  --fd-gray-500: #8B95A1;
-  --fd-gray-600: #6B7684;
-  --fd-gray-700: #4E5968;
-  --fd-gray-800: #333D4B;
-  --fd-gray-900: #191F28;
-  --fd-gray-1000: #111111;
+  /* LINE Gray (번호 500 이상을 텍스트 기본으로 사용, 400은 제한적으로) */
+  --pd-white: #FFFFFF;
+  --pd-gray-100: #FCFCFC;
+  --pd-gray-150: #F5F5F5;
+  --pd-gray-200: #EFEFEF;
+  --pd-gray-250: #E8E8E8;
+  --pd-gray-300: #DFDFDF;
+  --pd-gray-350: #C8C8C8;
+  --pd-gray-400: #B7B7B7;
+  --pd-gray-500: #949494;
+  --pd-gray-600: #777777;
+  --pd-gray-650: #616161;
+  --pd-gray-700: #555555;
+  --pd-gray-750: #3F3F3F;
+  --pd-gray-770: #383838;
+  --pd-gray-800: #2A2A2A;
+  --pd-gray-850: #1F1F1F;
+  --pd-gray-870: #1A1A1A;
+  --pd-gray-900: #111111;
+  --pd-black: #000000;
 
-  /* Red — Negative */
-  --fd-red-50: #FFEEEE;
-  --fd-red-100: #FFD4D6;
-  --fd-red-500: #FF334B;
-  --fd-red-600: #E42939;
-  --fd-red-700: #B81E2C;
+  /* LINE Blue */
+  --pd-blue-400: #96B2FF;
+  --pd-blue-500: #638DFF;
+  --pd-blue-600: #4270ED;
+  --pd-blue-700: #2F59CC;
 
-  /* Blue — Informative */
-  --fd-blue-50: #EAF3FF;
-  --fd-blue-100: #C9E0FF;
-  --fd-blue-500: #2A7CFF;
-  --fd-blue-600: #1B65E0;
+  /* LINE Navy */
+  --pd-navy-400: #C8CFDC;
+  --pd-navy-500: #98A0B3;
+  --pd-navy-600: #707991;
+  --pd-navy-700: #464F69;
+  --pd-navy-800: #323B54;
+  --pd-navy-850: #262F4A;
+  --pd-navy-900: #202A43;
 
-  /* Orange — Warning */
-  --fd-orange-50: #FFF4E5;
-  --fd-orange-100: #FFE0B3;
-  --fd-orange-500: #FF9500;
-  --fd-orange-600: #E07F00;
+  /* LINE Red */
+  --pd-red-400: #FF334B;
 
-  /* Spacing (4px grid) */
-  --fd-space-0: 0;
-  --fd-space-1: 2px;
-  --fd-space-2: 4px;
-  --fd-space-3: 8px;
-  --fd-space-4: 12px;
-  --fd-space-5: 16px;
-  --fd-space-6: 20px;
-  --fd-space-7: 24px;
-  --fd-space-8: 32px;
-  --fd-space-9: 40px;
-  --fd-space-10: 48px;
+  /* Pressed — HSV Value 자동 규칙으로 미리 계산한 값
+   * V ≤ 32% → +45%,  33~86% → −20%,  ≥ 87% → −35%  (utils/pressedColor.ts) */
+  --pd-green-pressed: #04943F;
+  --pd-red-pressed: #A62131;
+  --pd-blue-pressed: #405CA6;
+
+  /* Layout — 좌우 기본 마진 16, 컬럼 거터 */
+  --pd-margin: 16px;
+  --pd-gutter-2col: 9px;
+  --pd-gutter-3col: 8px;
+  --pd-gutter-4col: 5px;
+
+  /* Spacing (4px 기반) */
+  --pd-space-1: 2px;
+  --pd-space-2: 4px;
+  --pd-space-3: 8px;
+  --pd-space-4: 12px;
+  --pd-space-5: 16px;
+  --pd-space-6: 20px;
+  --pd-space-7: 24px;
+  --pd-space-8: 32px;
+  --pd-space-9: 40px;
 
   /* Radius */
-  --fd-radius-none: 0;
-  --fd-radius-xs: 4px;
-  --fd-radius-sm: 6px;
-  --fd-radius-md: 8px;
-  --fd-radius-lg: 12px;
-  --fd-radius-xl: 16px;
-  --fd-radius-full: 9999px;
+  --pd-radius-xs: 4px;
+  --pd-radius-sm: 6px;
+  --pd-radius-md: 8px;
+  --pd-radius-lg: 12px;
+  --pd-radius-xl: 16px;
+  --pd-radius-full: 9999px;
 
-  /* Typography */
-  --fd-font-family: "Pretendard", "Noto Sans KR", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-  --fd-font-size-10: 10px;
-  --fd-font-size-12: 12px;
-  --fd-font-size-13: 13px;
-  --fd-font-size-14: 14px;
-  --fd-font-size-15: 15px;
-  --fd-font-size-16: 16px;
-  --fd-font-size-18: 18px;
-  --fd-font-size-20: 20px;
-  --fd-font-size-24: 24px;
-  --fd-font-size-28: 28px;
-  --fd-font-size-32: 32px;
-  --fd-font-weight-regular: 400;
-  --fd-font-weight-medium: 500;
-  --fd-font-weight-semibold: 600;
-  --fd-font-weight-bold: 700;
-  --fd-line-height-tight: 1.3;
-  --fd-line-height-normal: 1.5;
+  /* Typography — OS 시스템 폰트 사용 (iOS: SF Pro / Apple SD Gothic Neo / Hiragino / PingFang / Thonburi) */
+  --pd-font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Apple SD Gothic Neo", "Hiragino Sans",
+    "PingFang SC", Thonburi, Roboto, "Noto Sans KR", "Noto Sans JP", "Segoe UI", sans-serif;
+  --pd-weight-regular: 400;
+  --pd-weight-medium: 500;
+  --pd-weight-semibold: 600;
+  --pd-weight-bold: 700;
+  --pd-weight-heavy: 800;
 
-  /* Motion & Elevation */
-  --fd-duration-fast: 120ms;
-  --fd-duration-normal: 200ms;
-  --fd-easing: cubic-bezier(0.2, 0, 0, 1);
-  --fd-shadow-1: 0 1px 3px rgba(0, 0, 0, 0.08);
-  --fd-shadow-2: 0 4px 12px rgba(0, 0, 0, 0.1);
-  --fd-shadow-3: 0 8px 28px rgba(0, 0, 0, 0.16);
+  /* Motion */
+  --pd-duration-fast: 120ms;
+  --pd-duration-normal: 200ms;
+  --pd-duration-fade: 500ms; /* Toast fade-out 0.5s */
+  --pd-easing: cubic-bezier(0.2, 0, 0, 1);
+
+  --pd-shadow-1: 0 1px 4px rgba(0, 0, 0, 0.1);
+  --pd-shadow-2: 0 4px 16px rgba(0, 0, 0, 0.15);
 }

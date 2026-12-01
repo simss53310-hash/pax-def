@@ -1,0 +1,39 @@
+import { Meta } from "@storybook/blocks";
+import { DoDont, Pair } from "../components/DocBlocks";
+import { ViewerBottomDemo } from "../components/UxDemos";
+
+<Meta title="UX Guidelines/Share" />
+
+# Share
+
+공유는 좋은 것을 친구와 나누는 행동입니다. 공유 아이콘 → 공유 대상 선택 → 전송 순서로 진행됩니다.
+
+## 공유 아이콘
+
+iOS와 Android 각각의 공유 아이콘을 써서, 사용자가 플랫폼 습관대로 기능을 바로 알아보게 합니다.
+
+## 진입점
+
+공유할 콘텐츠의 종류와 화면의 주요 액션에 맞춰 위치를 고릅니다.
+
+| 위치 | 언제 |
+| --- | --- |
+| 콘텐츠 옆 | 콘텐츠를 빠르게 공유하도록 눈에 띄는 곳에 둡니다. |
+| 콘텐츠 안 | 채팅 말풍선 옆 공유 버튼 |
+| 상단 내비게이션 | 페이지 전체 공유 (인앱 브라우저, 미니앱 포함) |
+| SNS 버튼 목록 | 콘텐츠 하단에서 각 SNS로 공유 |
+| 뷰어 하단 | 뷰어는 오른쪽 위에 주요 액션이 있는 경우가 많아, 공유는 하단에 둡니다. |
+
+## 뷰어 하단 배치
+
+<ViewerBottomDemo />
+
+<Pair>
+  <DoDont type="do">공유와 저장만 있으면 <b>공유는 왼쪽, 저장은 오른쪽</b>에 둡니다.</DoDont>
+  <DoDont type="do">삭제·공유·저장이 모두 있으면 <b>삭제는 왼쪽</b>, 공유·저장은 오른쪽에 둡니다. 하단에는 최대 4개까지 둘 수 있습니다.</DoDont>
+</Pair>
+
+## 공유 모듈
+
+공유 아이콘을 누르면 대상을 고르는 화면이 나타납니다. **하프 모달(Sheet)** 로 띄워 기존 맥락을 유지하고,
+친구 목록과 서비스를 한 화면에서 고를 수 있게 합니다. → [Bottom Sheet › 공유 모듈](?path=/story/components-overlay-bottom-sheet--share-module)

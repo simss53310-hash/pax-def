@@ -1,0 +1,11 @@
+.pd-search-bar { display: flex; align-items: center; gap: 8px; }
+.pd-search-bar__field {
+  flex: 1; display: flex; align-items: center; gap: 6px; height: 36px; padding: 0 10px;
+  border-radius: var(--pd-radius-md); background: var(--pd-color-secondary-background); color: var(--pd-color-secondary-icon);
+}
+.pd-search-bar[data-tone="navy"] .pd-search-bar__field { background: var(--pd-navy-800); color: var(--pd-navy-500); }
+.pd-search-bar[data-tone="navy"] .pd-search-bar__control { color: #fff; }
+.pd-search-bar__control { flex: 1; min-width: 0; border: 0; outline: 0; background: transparent; font: var(--pd-body2); color: var(--pd-color-primary-text); }
+.pd-search-bar__control::placeholder { color: inherit; }
+.pd-search-bar__control::-webkit-search-cancel-button { display: none; }
+.pd-search-bar__field:focus-within { box-shadow: var(--pd-focus-ring); }

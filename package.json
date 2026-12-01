@@ -1,7 +1,7 @@
 {
   "name": "pax-def",
-  "version": "0.1.0",
-  "description": "LINE Design System에서 영감을 받은 3단계 토큰 기반 React 디자인 시스템",
+  "version": "0.2.0",
+  "description": "LINE Design System for Messenger(LDSM)의 Foundation·Components·UX Guidelines를 React로 옮긴 디자인 시스템",
   "license": "Apache-2.0",
   "type": "module",
   "main": "./dist/index.js",

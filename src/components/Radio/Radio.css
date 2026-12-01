@@ -1,0 +1,15 @@
+.pd-radio { display: inline-flex; align-items: center; gap: 10px; cursor: pointer; font: var(--pd-body1); color: var(--pd-color-primary-text); }
+.pd-radio__input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.pd-radio__dot {
+  width: 22px; height: 22px; flex: none; border-radius: 50%;
+  border: 1.5px solid var(--pd-color-unselected-control); display: grid; place-items: center;
+  transition: border-color var(--pd-duration-fast);
+}
+.pd-radio__dot::after { content: ""; width: 12px; height: 12px; border-radius: 50%; background: var(--pd-color-accent); transform: scale(0); transition: transform var(--pd-duration-fast) var(--pd-easing); }
+.pd-radio__input:checked + .pd-radio__dot { border-color: var(--pd-color-accent); }
+.pd-radio__input:checked + .pd-radio__dot::after { transform: scale(1); }
+.pd-radio__input:focus-visible + .pd-radio__dot { box-shadow: var(--pd-focus-ring); }
+.pd-radio__input:disabled + .pd-radio__dot { opacity: 0.4; }
+.pd-radio[data-disabled] { cursor: not-allowed; color: var(--pd-color-disabled-text); }
+.pd-radio-group { display: grid; gap: 14px; border: 0; margin: 0; padding: 0; }
+.pd-radio-group legend { font: var(--pd-heading3); color: var(--pd-color-primary-text); margin-bottom: 10px; padding: 0; }

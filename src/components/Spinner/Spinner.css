@@ -1,0 +1,5 @@
+.pd-spinner { display: inline-block; color: var(--pd-color-secondary-icon); animation: pd-spin 0.9s linear infinite; }
+.pd-spinner[data-tone="white"] { color: #fff; }
+.pd-spinner[data-tone="green"] { color: var(--pd-color-accent); }
+@keyframes pd-spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .pd-spinner { animation-duration: 2.4s; } }

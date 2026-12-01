@@ -1,0 +1,32 @@
+import { Meta } from "@storybook/blocks";
+import { ModalVsNormal } from "../components/UxDemos";
+
+<Meta title="UX Guidelines/Modal" />
+
+# Modal
+
+모달 화면은 현재 화면 위에 떠 있는 화면입니다. 아래 화면이 비활성화되어, 사용자는 기존 흐름에서 잠시 벗어나 **하나의 작업에 집중**합니다.
+"채팅방 만들기"처럼 시작과 끝이 분명한 작업, 기존 흐름과 다른 새로운 경험을 줄 때 씁니다.
+
+## Modal view vs Normal view
+
+|  | Modal view | Normal view |
+| --- | --- | --- |
+| 닫기 버튼 | **X** | **&lt;** |
+| 닫기 제스처 | 아래로 당겨 닫기 | 스와이프 백 |
+| 전환 | 슬라이드 업 (빠른 전환, 확대/축소 가능) | 슬라이드 인 |
+| 하단 메인 탭 | 유지 불가 | 유지 가능 |
+
+<ModalVsNormal />
+
+홈·채팅·VOOM·뉴스처럼 하단 내비게이션의 주요 서비스 사이를 오가는 것이 중요하므로, 모달을 쓰면 **하단 내비게이션을 유지할 수 없다는 점**을 고려해 결정하세요.
+모달 안에서는 작업을 마치거나 모달을 닫아야만 이전 화면으로 돌아갑니다.
+
+## 모달 유형
+
+| | Fullscreen | Sheet |
+| --- | --- | --- |
+| 설명 | 기존 화면을 덮어 주의를 모읍니다. | 기존 화면을 스크림으로 남겨 맥락을 유지합니다. 핸들 바로 높이를 조절할 수 있습니다. |
+| 닫기 | 닫기 버튼, 아래로 스와이프 | 딤 영역 탭, 닫기 버튼, 아래로 스와이프 |
+| 언제 | 높은 집중이 필요한 작업 | 기존 화면의 맥락을 보면서 해야 하는 작업 |
+| 컴포넌트 | [Top Navigation](?path=/story/components-navigation-top-navigation--modal-view) `dismiss="close"` | [Bottom Sheet](?path=/docs/components-overlay-bottom-sheet--docs) |

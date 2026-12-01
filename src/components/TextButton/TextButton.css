@@ -1,0 +1,14 @@
+.pd-text-button {
+  --pd-tb-fg: var(--pd-color-primary-text);
+  display: inline-flex; align-items: center; gap: 4px; height: 32px; padding: 0 4px;
+  border: 0; background: transparent; border-radius: var(--pd-radius-xs);
+  font: var(--pd-title5); color: var(--pd-tb-fg); cursor: pointer;
+}
+.pd-text-button[data-tone="green"] { --pd-tb-fg: var(--pd-color-accent); }
+.pd-text-button[data-tone="blue"] { --pd-tb-fg: var(--pd-color-link-text); }
+.pd-text-button[data-tone="gray"] { --pd-tb-fg: var(--pd-color-secondary-text); }
+.pd-text-button[data-tone="red"] { --pd-tb-fg: var(--pd-color-destructive); }
+.pd-text-button[data-size="small"] { height: 26px; font: var(--pd-weight-semibold) 13px/1 var(--pd-font-family); }
+.pd-text-button:active:not(:disabled) { background: var(--pd-color-highlight); }
+.pd-text-button:focus-visible { outline: none; box-shadow: var(--pd-focus-ring); }
+.pd-text-button:disabled { color: var(--pd-color-disabled-text); cursor: not-allowed; }
