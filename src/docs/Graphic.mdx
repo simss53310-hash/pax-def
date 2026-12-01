@@ -29,7 +29,25 @@ LINE 서비스 전반(금융, ID, IT, 커머스, 음식 등)에서 일관된 브
 - **Application** — 여러 소스를 분해·조합해 새 그래픽을 만듭니다.
 - **Popup graphic** — 팝업에 들어가는 그래픽도 같은 방식으로 분해·조립해 씁니다. → [Popup](?path=/docs/components-overlay-popup--docs)
 
-## Pax Def 그래픽 라이브러리
+## Line Awesome 그래픽 아이콘
+
+[Icon Design System – Line Awesome (Icons8)](https://www.figma.com/design/t9PyKQjdg8ewOoeSuRmKcs/Icon-Design-System---Line-Awesome-Icons8--Community-) Figma 파일의 Line Awesome 세트입니다.
+같은 원본(line-awesome@1.3.0, MIT License)에서 **1,111개**를 가져왔고, 상표 문제가 있는 브랜드 로고 433개는 뺐습니다.
+가는 선 스타일이라 Empty·Banner·리스트 썸네일처럼 개념을 단순하게 보여줄 때 씁니다.
+
+```tsx
+import { LineIcon } from "pax-def/icons";   // 메인 패키지와 분리된 진입점 (약 690KB, gzip 180KB)
+
+<LineIcon name="shopping-cart-solid" size={48} label="장바구니" />
+```
+
+- 이름은 Line Awesome 원래 이름입니다. `-solid`가 없으면 테두리형, 있으면 조금 더 채워진 형태입니다. 한 화면에서는 한 스타일로 통일하세요.
+- 색은 `currentColor`를 따르므로 Rainbow Color 토큰으로 칠할 수 있습니다: `<LineIcon name="gift-solid" style={{ color: "var(--pd-rainbow-magenta-600)" }} />`
+- 검색 후 아이콘을 클릭하면 코드가 복사됩니다.
+
+<Canvas of={GraphicStories.LineAwesome} />
+
+## Pax Def 오브젝트 그래픽
 
 아래는 위 카테고리 구성에 맞춰 Pax Def에서 새로 그린 단순 도형 그래픽입니다(LINE 원본 일러스트가 아님).
 색은 [Rainbow Color](?path=/docs/foundations-rainbow-color--docs) 토큰만 사용하며, 다크 모드에서도 같은 색을 유지합니다.
@@ -42,3 +60,7 @@ import { Graphic, Empty } from "pax-def";
 <Empty title="결제 내역이 없어요" action={…} />
 <Graphic name="wallet" size={80} title="지갑" />
 ```
+
+---
+
+<small>Line Awesome by Icons8 — MIT License. 데이터는 `scripts/build-line-awesome.mjs`로 생성합니다.</small>

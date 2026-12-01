@@ -1,6 +1,6 @@
 {
   "name": "pax-def",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "description": "LINE Design System for Messenger(LDSM)의 Foundation·Components·UX Guidelines를 React로 옮긴 디자인 시스템",
   "license": "Apache-2.0",
   "type": "module",
@@ -8,17 +8,29 @@
   "module": "./dist/index.js",
   "types": "./dist/index.d.ts",
   "exports": {
-    ".": "./dist/index.js",
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./icons": {
+      "types": "./dist/icons/index.d.ts",
+      "default": "./dist/icons.js"
+    },
     "./styles.css": "./dist/style.css"
   },
-  "files": ["dist"],
-  "sideEffects": ["**/*.css"],
+  "files": [
+    "dist"
+  ],
+  "sideEffects": [
+    "**/*.css"
+  ],
   "scripts": {
     "dev": "storybook dev -p 6006",
     "storybook": "storybook dev -p 6006",
     "build-storybook": "storybook build -o storybook-static",
     "build": "vite build && tsc -p tsconfig.build.json",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "icons": "node scripts/build-line-awesome.mjs"
   },
   "peerDependencies": {
     "react": ">=18",

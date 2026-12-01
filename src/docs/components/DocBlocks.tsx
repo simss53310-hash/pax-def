@@ -2,7 +2,7 @@ import type { CSSProperties, ReactNode } from "react";
 
 const card: CSSProperties = { border: "1px solid #EFEFEF", borderRadius: 12, padding: 20, background: "#fff" };
 
-export function Hero({ title, eyebrow = "v0.3.0", children }: { title: string; eyebrow?: string; children: ReactNode }) {
+export function Hero({ title, eyebrow = "v0.4.0", children }: { title: string; eyebrow?: string; children: ReactNode }) {
   return (
     <div style={{ background: "#06C755", color: "#fff", borderRadius: 16, padding: "40px 32px", margin: "8px 0 32px" }}>
       <div style={{ display: "inline-block", fontSize: 12, fontWeight: 700, background: "rgba(255,255,255,.2)", padding: "4px 10px", borderRadius: 999, marginBottom: 16 }}>{eyebrow}</div>
