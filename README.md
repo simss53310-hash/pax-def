@@ -2,7 +2,7 @@
 
 > LINE Design System의 원칙에서 영감을 받은 **3단계 토큰 + React** 디자인 시스템
 
-📖 **문서(Storybook):** `https://<YOUR_GITHUB_ID>.github.io/pax-def/?path=/docs/getting-started-introduction--docs`
+📖 **문서(Storybook):** `https://simss53310-hash.github.io/pax-def/?path=/docs/getting-started-introduction--docs`
 
 ## 특징
 
@@ -18,7 +18,7 @@ Button · Input · Badge · Checkbox · Switch · Tabs · Avatar · Card · Aler
 ## 사용법
 
 ```bash
-npm install github:<YOUR_GITHUB_ID>/pax-def
+npm install github:simss53310-hash/pax-def
 ```
 
 ```tsx
