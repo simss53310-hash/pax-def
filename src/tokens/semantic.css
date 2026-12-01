@@ -1,0 +1,70 @@
+/* ───────── Tier 2 · Semantic ─────────
+ * 의도(전경, 표면, 테두리, 상태)를 표현합니다. 다크 모드는 이 층만 바꿉니다. */
+:root,
+[data-theme="light"] {
+  --fd-color-bg: var(--fd-gray-0);
+  --fd-color-bg-subtle: var(--fd-gray-50);
+  --fd-color-bg-muted: var(--fd-gray-100);
+  --fd-color-bg-elevated: var(--fd-gray-0);
+  --fd-color-bg-inverse: var(--fd-gray-900);
+
+  --fd-color-fg: var(--fd-gray-1000);
+  --fd-color-fg-secondary: var(--fd-gray-700);
+  --fd-color-fg-tertiary: var(--fd-gray-500);
+  --fd-color-fg-disabled: var(--fd-gray-400);
+  --fd-color-fg-inverse: var(--fd-gray-0);
+  --fd-color-fg-on-brand: var(--fd-gray-0);
+
+  --fd-color-border: var(--fd-gray-200);
+  --fd-color-border-strong: var(--fd-gray-300);
+  --fd-color-border-focus: var(--fd-green-500);
+
+  --fd-color-brand: var(--fd-green-500);
+  --fd-color-brand-hover: var(--fd-green-600);
+  --fd-color-brand-active: var(--fd-green-700);
+  --fd-color-brand-subtle: var(--fd-green-50);
+  --fd-color-brand-fg: var(--fd-green-700);
+
+  --fd-color-negative: var(--fd-red-500);
+  --fd-color-negative-hover: var(--fd-red-600);
+  --fd-color-negative-subtle: var(--fd-red-50);
+  --fd-color-negative-fg: var(--fd-red-700);
+
+  --fd-color-info: var(--fd-blue-500);
+  --fd-color-info-subtle: var(--fd-blue-50);
+  --fd-color-info-fg: var(--fd-blue-600);
+
+  --fd-color-warning: var(--fd-orange-500);
+  --fd-color-warning-subtle: var(--fd-orange-50);
+  --fd-color-warning-fg: var(--fd-orange-600);
+
+  --fd-color-overlay: rgba(0, 0, 0, 0.5);
+  --fd-focus-ring: 0 0 0 3px rgba(6, 199, 85, 0.35);
+}
+
+[data-theme="dark"] {
+  --fd-color-bg: #111111;
+  --fd-color-bg-subtle: #1A1C20;
+  --fd-color-bg-muted: #24272C;
+  --fd-color-bg-elevated: #1E2024;
+  --fd-color-bg-inverse: var(--fd-gray-50);
+
+  --fd-color-fg: #F2F4F6;
+  --fd-color-fg-secondary: #B0B8C1;
+  --fd-color-fg-tertiary: #8B95A1;
+  --fd-color-fg-disabled: #4E5968;
+  --fd-color-fg-inverse: var(--fd-gray-1000);
+
+  --fd-color-border: #2C3036;
+  --fd-color-border-strong: #3D424A;
+
+  --fd-color-brand-subtle: rgba(6, 199, 85, 0.16);
+  --fd-color-brand-fg: var(--fd-green-300);
+  --fd-color-negative-subtle: rgba(255, 51, 75, 0.16);
+  --fd-color-negative-fg: #FF7A8A;
+  --fd-color-info-subtle: rgba(42, 124, 255, 0.18);
+  --fd-color-info-fg: #7DB0FF;
+  --fd-color-warning-subtle: rgba(255, 149, 0, 0.18);
+  --fd-color-warning-fg: #FFB84D;
+  --fd-color-overlay: rgba(0, 0, 0, 0.7);
+}

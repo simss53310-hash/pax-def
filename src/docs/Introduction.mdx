@@ -1,0 +1,70 @@
+import { Meta } from "@storybook/blocks";
+import { Hero, Grid, LinkCard, Tier } from "./components/DocBlocks";
+
+<Meta title="Getting Started/Introduction" />
+
+<Hero title="Pax Def">
+  LINE Design System의 원칙에서 영감을 받은, <b>3단계 토큰 구조</b>와 <b>접근성 우선</b> 컴포넌트로 이루어진 React 디자인 시스템입니다.
+  기본값으로 일관되고, 필요할 때는 CSS 변수 하나로 커스터마이즈할 수 있습니다.
+</Hero>
+
+## 왜 디자인 시스템인가
+
+여러 서비스와 팀이 같은 기능(탭, 버튼, 팝업)을 저마다 다르게 만들면, 사용자는 혼란을 겪고 디자이너와 개발자는 같은 결정을 반복합니다.
+Pax Def는 다음 세 가지를 목표로 합니다.
+
+- **효율성** — 반복되는 결정을 토큰과 컴포넌트로 고정해 제품 개발 속도를 높입니다.
+- **좋은 디자인** — 검증된 색상·타이포그래피·간격 규칙을 누구나 같은 품질로 사용합니다.
+- **높은 완성도** — 키보드 탐색, 포커스 링, ARIA 속성 등 접근성을 기본으로 제공합니다.
+
+## 3단계 토큰 구조
+
+<div style={{ display: "grid", gap: 12, margin: "16px 0 32px" }}>
+  <Tier n={1} title="Primitive — 원시 값" example="--fd-green-500: #06C755">
+    팔레트, 간격, 반경, 폰트 크기 같은 원시 값입니다. 컴포넌트에서 직접 참조하지 않습니다.
+  </Tier>
+  <Tier n={2} title="Semantic — 의도" example="--fd-color-brand: var(--fd-green-500)">
+    전경·표면·테두리·상태 같은 의미를 부여합니다. 다크 모드는 이 층만 교체합니다.
+  </Tier>
+  <Tier n={3} title="Component — 컴포넌트" example="--fd-button-bg: var(--fd-color-brand)">
+    각 컴포넌트는 필요한 CSS 변수만 노출합니다. 커스터마이즈는 이 변수를 덮어쓰면 됩니다.
+  </Tier>
+</div>
+
+```css
+/* 예: 우리 서비스 버튼만 더 둥글고 크게 */
+.my-app .fd-button {
+  --fd-button-radius: var(--fd-radius-full);
+  --fd-button-height: 48px;
+}
+```
+
+## 둘러보기
+
+<Grid>
+  <LinkCard title="설치하기" href="?path=/docs/getting-started-installation--docs">패키지 설치와 스타일 불러오기</LinkCard>
+  <LinkCard title="Colors" href="?path=/docs/foundations-colors--docs">브랜드 그린과 시맨틱 컬러</LinkCard>
+  <LinkCard title="Typography" href="?path=/docs/foundations-typography--docs">폰트 스케일과 굵기</LinkCard>
+  <LinkCard title="Components" href="?path=/docs/components-button--docs">10개의 React 컴포넌트</LinkCard>
+</Grid>
+
+## 컴포넌트
+
+| 컴포넌트 | 설명 |
+| --- | --- |
+| [Button](?path=/docs/components-button--docs) | primary / secondary / outline / ghost / negative, 3가지 크기, 로딩 |
+| [Input](?path=/docs/components-input--docs) | 라벨, 힌트, 오류 상태, 아이콘 슬롯 |
+| [Badge](?path=/docs/components-badge--docs) | 톤별 subtle / solid, 숫자 카운트 |
+| [Checkbox](?path=/docs/components-checkbox--docs) | 원형(기본) / 사각형 |
+| [Switch](?path=/docs/components-switch--docs) | `role="switch"` 토글 |
+| [Tabs](?path=/docs/components-tabs--docs) | 밑줄형 / 칩형, 키보드 탐색 |
+| [Avatar](?path=/docs/components-avatar--docs) | 스쿼클 / 원형, 이니셜 폴백, 온라인 상태 |
+| [Card](?path=/docs/components-card--docs) | outline / elevated / filled |
+| [Alert](?path=/docs/components-alert--docs) | 톤별 안내 메시지, 닫기 |
+| [Dialog](?path=/docs/components-dialog--docs) | 네이티브 `<dialog>` 기반 모달 |
+
+> 툴바의 **Theme** 버튼으로 라이트/다크 모드를 전환해 볼 수 있습니다.
+
+---
+
+<small>Pax Def는 LINE / LY Corporation과 무관한 개인 프로젝트이며, [LINE Design System](https://designsystem.line.me/)과 [LINE Engineering 블로그](https://engineering.linecorp.com/ko/blog/line-design-system)의 공개된 원칙을 참고했습니다.</small>

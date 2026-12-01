@@ -1,0 +1,37 @@
+import { Meta } from "@storybook/blocks";
+import { Grid, Swatch, Palette } from "./components/DocBlocks";
+
+<Meta title="Foundations/Colors" />
+
+# Colors
+
+브랜드 컬러는 **Forest Green `#06C755`** 입니다. 컬러는 원시 팔레트(Primitive)와 의미 기반 시맨틱 토큰(Semantic)으로 나뉘며,
+컴포넌트는 시맨틱 토큰만 사용합니다.
+
+## Primitive palette
+
+<Palette name="Green" prefix="green" steps={[["50","#E6F9EE"],["100","#C2F0D4"],["200","#8FE3B1"],["300","#55D78A"],["400","#22CD6B"],["500","#06C755"],["600","#05B04B"],["700","#04913E"],["800","#037131"],["900","#024F22"]]} />
+<Palette name="Gray" prefix="gray" steps={[["0","#FFFFFF"],["50","#F7F8FA"],["100","#EFF1F4"],["200","#E5E8EB"],["300","#D1D6DB"],["400","#B0B8C1"],["500","#8B95A1"],["600","#6B7684"],["700","#4E5968"],["800","#333D4B"],["900","#191F28"],["1000","#111111"]]} />
+<Palette name="Red · Blue · Orange" prefix="red|blue|orange" steps={[["red 500","#FF334B"],["red 600","#E42939"],["blue 500","#2A7CFF"],["blue 600","#1B65E0"],["orange 500","#FF9500"],["orange 600","#E07F00"]]} />
+
+## Semantic tokens
+
+<Grid min={160}>
+  <Swatch name="Brand" value="#06C755" token="--fd-color-brand" />
+  <Swatch name="Brand subtle" value="#E6F9EE" token="--fd-color-brand-subtle" />
+  <Swatch name="Foreground" value="#111111" token="--fd-color-fg" />
+  <Swatch name="Fg secondary" value="#4E5968" token="--fd-color-fg-secondary" />
+  <Swatch name="Fg tertiary" value="#8B95A1" token="--fd-color-fg-tertiary" />
+  <Swatch name="Background" value="#FFFFFF" token="--fd-color-bg" />
+  <Swatch name="Bg subtle" value="#F7F8FA" token="--fd-color-bg-subtle" />
+  <Swatch name="Border" value="#E5E8EB" token="--fd-color-border" />
+  <Swatch name="Negative" value="#FF334B" token="--fd-color-negative" />
+  <Swatch name="Info" value="#2A7CFF" token="--fd-color-info" />
+  <Swatch name="Warning" value="#FF9500" token="--fd-color-warning" />
+</Grid>
+
+## 사용 원칙
+
+- 브랜드 그린은 **가장 중요한 하나의 액션**에만 사용합니다.
+- 오류·삭제 등 되돌릴 수 없는 액션에는 `negative`를 사용합니다.
+- 텍스트는 `fg` → `fg-secondary` → `fg-tertiary` 순으로 위계를 표현합니다.

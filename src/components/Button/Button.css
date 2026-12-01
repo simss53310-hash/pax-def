@@ -1,0 +1,52 @@
+/* Tier 3 · Component tokens */
+.fd-button {
+  --fd-button-height: 40px;
+  --fd-button-padding-x: var(--fd-space-5);
+  --fd-button-font-size: var(--fd-font-size-15);
+  --fd-button-radius: var(--fd-radius-md);
+  --fd-button-bg: var(--fd-color-brand);
+  --fd-button-bg-hover: var(--fd-color-brand-hover);
+  --fd-button-bg-active: var(--fd-color-brand-active);
+  --fd-button-fg: var(--fd-color-fg-on-brand);
+  --fd-button-border: transparent;
+
+  display: inline-flex; align-items: center; justify-content: center; gap: var(--fd-space-3);
+  height: var(--fd-button-height); padding: 0 var(--fd-button-padding-x);
+  font: inherit; font-family: var(--fd-font-family); font-size: var(--fd-button-font-size);
+  font-weight: var(--fd-font-weight-semibold); line-height: 1; white-space: nowrap;
+  color: var(--fd-button-fg); background: var(--fd-button-bg);
+  border: 1px solid var(--fd-button-border); border-radius: var(--fd-button-radius);
+  cursor: pointer; user-select: none;
+  transition: background var(--fd-duration-fast) var(--fd-easing), transform var(--fd-duration-fast) var(--fd-easing);
+}
+.fd-button:hover:not(:disabled) { background: var(--fd-button-bg-hover); }
+.fd-button:active:not(:disabled) { background: var(--fd-button-bg-active); transform: scale(0.98); }
+.fd-button:focus-visible { outline: none; box-shadow: var(--fd-focus-ring); }
+.fd-button:disabled { cursor: not-allowed; --fd-button-bg: var(--fd-color-bg-muted); --fd-button-fg: var(--fd-color-fg-disabled); --fd-button-border: transparent; }
+
+.fd-button[data-variant="secondary"] {
+  --fd-button-bg: var(--fd-color-brand-subtle); --fd-button-bg-hover: var(--fd-green-100);
+  --fd-button-bg-active: var(--fd-green-200); --fd-button-fg: var(--fd-color-brand-fg);
+}
+.fd-button[data-variant="outline"] {
+  --fd-button-bg: transparent; --fd-button-bg-hover: var(--fd-color-bg-subtle);
+  --fd-button-bg-active: var(--fd-color-bg-muted); --fd-button-fg: var(--fd-color-fg);
+  --fd-button-border: var(--fd-color-border-strong);
+}
+.fd-button[data-variant="ghost"] {
+  --fd-button-bg: transparent; --fd-button-bg-hover: var(--fd-color-bg-subtle);
+  --fd-button-bg-active: var(--fd-color-bg-muted); --fd-button-fg: var(--fd-color-fg);
+}
+.fd-button[data-variant="negative"] {
+  --fd-button-bg: var(--fd-color-negative); --fd-button-bg-hover: var(--fd-color-negative-hover);
+  --fd-button-bg-active: var(--fd-red-700);
+}
+.fd-button[data-size="sm"] { --fd-button-height: 32px; --fd-button-padding-x: var(--fd-space-4); --fd-button-font-size: var(--fd-font-size-13); --fd-button-radius: var(--fd-radius-sm); }
+.fd-button[data-size="lg"] { --fd-button-height: 52px; --fd-button-padding-x: var(--fd-space-7); --fd-button-font-size: var(--fd-font-size-16); --fd-button-radius: var(--fd-radius-lg); }
+.fd-button[data-shape="pill"] { --fd-button-radius: var(--fd-radius-full); }
+.fd-button[data-full-width="true"] { width: 100%; }
+.fd-button__spinner {
+  width: 1em; height: 1em; border: 2px solid currentColor; border-right-color: transparent;
+  border-radius: 50%; animation: fd-spin 0.7s linear infinite;
+}
+@keyframes fd-spin { to { transform: rotate(360deg); } }

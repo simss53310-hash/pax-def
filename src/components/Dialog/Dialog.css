@@ -1,0 +1,15 @@
+.fd-dialog {
+  --fd-dialog-width: 320px;
+  --fd-dialog-radius: var(--fd-radius-xl);
+  width: var(--fd-dialog-width); max-width: calc(100vw - 32px); padding: 0; border: 0;
+  border-radius: var(--fd-dialog-radius); background: var(--fd-color-bg-elevated); color: var(--fd-color-fg);
+  box-shadow: var(--fd-shadow-3); font-family: var(--fd-font-family);
+}
+.fd-dialog::backdrop { background: var(--fd-color-overlay); }
+.fd-dialog[open] { animation: fd-dialog-in var(--fd-duration-normal) var(--fd-easing); }
+@keyframes fd-dialog-in { from { opacity: 0; transform: scale(0.96); } }
+.fd-dialog__content { padding: var(--fd-space-8) var(--fd-space-6) var(--fd-space-6); text-align: center; display: grid; gap: var(--fd-space-3); }
+.fd-dialog__title { margin: 0; font-size: var(--fd-font-size-18); font-weight: var(--fd-font-weight-bold); }
+.fd-dialog__desc { margin: 0; font-size: var(--fd-font-size-14); color: var(--fd-color-fg-secondary); line-height: var(--fd-line-height-normal); }
+.fd-dialog__actions { display: flex; gap: var(--fd-space-3); padding: 0 var(--fd-space-6) var(--fd-space-6); }
+.fd-dialog__actions > * { flex: 1; }

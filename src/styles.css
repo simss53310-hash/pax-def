@@ -1,0 +1,17 @@
+@import "./tokens/primitive.css";
+@import "./tokens/semantic.css";
+@import "./components/Button/Button.css";
+@import "./components/Input/Input.css";
+@import "./components/Badge/Badge.css";
+@import "./components/Checkbox/Checkbox.css";
+@import "./components/Switch/Switch.css";
+@import "./components/Tabs/Tabs.css";
+@import "./components/Avatar/Avatar.css";
+@import "./components/Card/Card.css";
+@import "./components/Alert/Alert.css";
+@import "./components/Dialog/Dialog.css";
+
+.fd-root, [data-theme] {
+  font-family: var(--fd-font-family);
+  -webkit-font-smoothing: antialiased;
+}
