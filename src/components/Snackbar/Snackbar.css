@@ -10,7 +10,7 @@
 .pd-snackbar__text { flex: 1; min-width: 0; display: grid; gap: 2px; }
 .pd-snackbar__title { font: var(--pd-title5); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .pd-snackbar__desc { font: var(--pd-body3); opacity: 0.8; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
-.pd-snackbar .pd-text-button { --pd-tb-fg: var(--pd-green); }
+.pd-snackbar .pd-text-button { --pd-tb-fg: var(--pd-purple-light); }
 .pd-snackbar-region { position: fixed; left: 0; right: 0; display: flex; justify-content: center; z-index: 1000; pointer-events: none; }
 .pd-snackbar-region > * { pointer-events: auto; }
 .pd-snackbar-region[data-position="bottom"] { bottom: 72px; }

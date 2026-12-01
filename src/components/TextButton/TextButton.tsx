@@ -2,7 +2,7 @@ import { forwardRef, type ButtonHTMLAttributes, type ReactNode } from "react";
 import { cx } from "../../utils/cx";
 
 export interface TextButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
-  tone?: "black" | "green" | "blue" | "gray" | "red";
+  tone?: "black" | "primary" | "blue" | "gray" | "red";
   size?: "small" | "medium";
   /** 라벨 뒤 아이콘 (예: 더보기 화살표) */
   trailingIcon?: ReactNode;

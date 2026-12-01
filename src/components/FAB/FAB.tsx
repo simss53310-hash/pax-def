@@ -6,12 +6,12 @@ export interface FABProps extends Omit<ButtonHTMLAttributes<HTMLButtonElement>, 
   "aria-label": string;
   /** 대표 동작 아이콘. '+'(plus)는 확장형에만 씁니다. */
   icon: IconName;
-  /** green: 1Depth 기본 / white: 주로 2Depth */
-  type?: "green" | "white";
+  /** primary: 1Depth 기본 / white: 주로 2Depth */
+  type?: "primary" | "white";
 }
 
 /** 화면에서 가장 기본적이고 흔한 작업을 수행하는 플로팅 액션 버튼. 크기·색 커스터마이즈 불가 */
-export function FAB({ icon, type = "green", className, ...rest }: FABProps) {
+export function FAB({ icon, type = "primary", className, ...rest }: FABProps) {
   return (
     <button type="button" className={cx("pd-fab", className)} data-type={type} {...rest}>
       <Icon name={icon} size={26} stroke={1.8} />

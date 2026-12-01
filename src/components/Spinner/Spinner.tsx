@@ -1,6 +1,6 @@
 export interface SpinnerProps {
   size?: number;
-  tone?: "gray" | "white" | "green";
+  tone?: "gray" | "white" | "primary";
   label?: string;
 }
 

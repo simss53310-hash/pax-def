@@ -14,6 +14,6 @@ export default meta;
 type Story = StoryObj<typeof meta>;
 
 export const Gray: Story = { args: { thumbnail: "https://picsum.photos/seed/theme/88/88" } };
-export const Green: Story = { args: { tone: "green" } };
+export const Primary: Story = { args: { tone: "primary" } };
 export const Navy: Story = { args: { tone: "navy", title: "LINE Pay 이벤트", description: "결제하면 포인트 2배" } };
 export const Image: Story = { args: { tone: "image", backgroundImage: "https://picsum.photos/seed/banner/686/192", title: "여름 스티커 페스티벌" } };

@@ -4,7 +4,7 @@
   border: 0; background: transparent; border-radius: var(--pd-radius-xs);
   font: var(--pd-title5); color: var(--pd-tb-fg); cursor: pointer;
 }
-.pd-text-button[data-tone="green"] { --pd-tb-fg: var(--pd-color-accent); }
+.pd-text-button[data-tone="primary"] { --pd-tb-fg: var(--pd-color-accent-text); }
 .pd-text-button[data-tone="blue"] { --pd-tb-fg: var(--pd-color-link-text); }
 .pd-text-button[data-tone="gray"] { --pd-tb-fg: var(--pd-color-secondary-text); }
 .pd-text-button[data-tone="red"] { --pd-tb-fg: var(--pd-color-destructive); }

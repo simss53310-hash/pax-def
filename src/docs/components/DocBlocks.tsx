@@ -2,9 +2,9 @@ import type { CSSProperties, ReactNode } from "react";
 
 const card: CSSProperties = { border: "1px solid #EFEFEF", borderRadius: 12, padding: 20, background: "#fff" };
 
-export function Hero({ title, eyebrow = "v0.4.0", children }: { title: string; eyebrow?: string; children: ReactNode }) {
+export function Hero({ title, eyebrow = "v0.5.0", children }: { title: string; eyebrow?: string; children: ReactNode }) {
   return (
-    <div style={{ background: "#06C755", color: "#fff", borderRadius: 16, padding: "40px 32px", margin: "8px 0 32px" }}>
+    <div style={{ background: "#8619F4", color: "#fff", borderRadius: 16, padding: "40px 32px", margin: "8px 0 32px" }}>
       <div style={{ display: "inline-block", fontSize: 12, fontWeight: 700, background: "rgba(255,255,255,.2)", padding: "4px 10px", borderRadius: 999, marginBottom: 16 }}>{eyebrow}</div>
       <div style={{ fontSize: 36, fontWeight: 800, letterSpacing: "-0.02em", lineHeight: 1.2 }}>{title}</div>
       <div style={{ fontSize: 16, opacity: 0.95, marginTop: 12, lineHeight: 1.6, maxWidth: 680 }}>{children}</div>
@@ -28,7 +28,7 @@ export function LinkCard({ title, href, children }: { title: string; href: strin
 export function Tier({ n, title, example, children }: { n: number; title: string; example: string; children: ReactNode }) {
   return (
     <div style={{ ...card, display: "flex", gap: 16, alignItems: "flex-start" }}>
-      <div style={{ flex: "none", width: 36, height: 36, borderRadius: 10, background: "#06C755", color: "#fff", display: "grid", placeItems: "center", fontWeight: 800 }}>{n}</div>
+      <div style={{ flex: "none", width: 36, height: 36, borderRadius: 10, background: "#8619F4", color: "#fff", display: "grid", placeItems: "center", fontWeight: 800 }}>{n}</div>
       <div>
         <div style={{ fontWeight: 700, fontSize: 16 }}>{title}</div>
         <div style={{ fontSize: 14, color: "#616161", margin: "4px 0 8px", lineHeight: 1.5 }}>{children}</div>
@@ -71,7 +71,7 @@ export function Palette({ name, steps, note }: { name: string; steps: Array<[str
 }
 
 export function DoDont({ type, children, example }: { type: "do" | "dont" | "caution"; children: ReactNode; example?: ReactNode }) {
-  const c = { do: ["#06C755", "Do"], dont: ["#FF334B", "Don't"], caution: ["#FF9500", "Caution"] }[type];
+  const c = { do: ["#8619F4", "Do"], dont: ["#FF334B", "Don't"], caution: ["#FF9500", "Caution"] }[type];
   return (
     <div style={{ border: "1px solid #EFEFEF", borderTop: `4px solid ${c[0]}`, borderRadius: 10, overflow: "hidden", background: "#fff" }}>
       {example && <div style={{ background: "#F5F5F5", padding: 20, display: "flex", justifyContent: "center" }}>{example}</div>}

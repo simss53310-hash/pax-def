@@ -78,7 +78,7 @@ export function MultiSelectDemo() {
   const all = sel.length === names.length;
   return (
     <div style={{ ...box, display: "block", width: 343, padding: 0, overflow: "hidden" }}>
-      <TopNavigation dismiss="close" title={sel.length ? `친구 선택 ${sel.length}` : "친구 선택"} actions={<TextButton tone="green" disabled={!sel.length}>확인</TextButton>} />
+      <TopNavigation dismiss="close" title={sel.length ? `친구 선택 ${sel.length}` : "친구 선택"} actions={<TextButton tone="primary" disabled={!sel.length}>확인</TextButton>} />
       {sel.length > 0 && (
         <div style={{ display: "flex", gap: 6, padding: "8px 16px", overflowX: "auto", borderBottom: "1px solid var(--pd-color-separator)" }}>
           {sel.map((n) => <Chip key={n} size="small" image={img(names.indexOf(n) + 11)} onClick={() => toggle(n)} icon={<Icon name="close" size={12} />}>{n}</Chip>)}
@@ -118,7 +118,7 @@ export function ModalVsNormal() {
         { label: "Modal view", dismiss: "close" as const, title: "채팅방 만들기" },
       ].map((v) => (
         <div key={v.label} style={{ width: 280, border: "1px solid #EFEFEF", borderRadius: 12, overflow: "hidden", background: "var(--pd-color-background)" }}>
-          <TopNavigation dismiss={v.dismiss} title={v.title} actions={v.dismiss === "close" ? <TextButton tone="green">완료</TextButton> : undefined} />
+          <TopNavigation dismiss={v.dismiss} title={v.title} actions={v.dismiss === "close" ? <TextButton tone="primary">완료</TextButton> : undefined} />
           <div style={{ padding: 16, font: "var(--pd-body3)", color: "var(--pd-color-tertiary-text)" }}>
             {v.dismiss === "back" ? "슬라이드 인 · 스와이프 백 · 하단 탭 유지" : "슬라이드 업 · 아래로 당겨 닫기 · 하단 탭 없음"}
           </div>

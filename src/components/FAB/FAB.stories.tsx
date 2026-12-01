@@ -16,7 +16,7 @@ const meta = {
       description: {
         component:
           "화면에서 가장 기본적인 작업(주로 새 콘텐츠 만들기)을 수행합니다. 모든 콘텐츠 위에 떠 있는 원형 버튼입니다.\n\n" +
-          "- **Green**: 1Depth 기본 · **White**: 주로 2Depth\n- 크기는 하나뿐이며 디자인 커스터마이즈를 허용하지 않습니다.\n" +
+          "- **Primary(보라)**: 1Depth 기본 · **White**: 주로 2Depth\n- 크기는 하나뿐이며 디자인 커스터마이즈를 허용하지 않습니다.\n" +
           "- 오른쪽 아래에 **16** 간격으로 두고, 하단 내비게이션이 있으면 그 위에 둡니다.\n" +
           "- **'+' 아이콘은 확장형에만** 씁니다. 확장 시 메인 작업과 관련된 동작 **3~6개**를 제공하고, 더 깊은 단계로 펼치지 않습니다.\n" +
           "- 배경과 대비가 낮으면 FAB가 보이지 않을 수 있으니 주의하세요.",
@@ -27,7 +27,7 @@ const meta = {
 export default meta;
 type Story = StoryObj<typeof meta>;
 
-export const Green: Story = {};
+export const Primary: Story = {};
 export const White: Story = { args: { type: "white" } };
 export const States: Story = {
   render: (a) => (

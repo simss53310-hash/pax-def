@@ -9,7 +9,18 @@ import { PressedDemo } from "./components/FoundationDemos";
 LINE Color Palette는 일관된 브랜드 경험을 위한 표준 색상표입니다. 색은 **목적을 가지고** 써서, 서비스가 전하려는 메시지를 사용자가 분명히 이해하게 합니다.
 각 칸의 `L`은 흰 배경(#FFFFFF), `D`는 다크 배경(Gray 900 #111111)과의 대비입니다.
 
-## Primary Color Palette
+## Brand Color — Pax Def Purple
+
+Pax Def의 메인 색상은 **보라 `#8619F4`** 입니다. 주요 버튼, 선택 상태, 포커스 링 등 `--pd-color-accent`를 쓰는 모든 곳에 적용됩니다.
+흰 글씨와의 대비는 6.07 : 1(AA 통과), 다크 배경(#111111) 위 대비는 3.11 : 1입니다. 어두운 배경 위 작은 텍스트·아이콘에는 밝은 보라를 씁니다.
+
+<Palette name="Pax Def Purple" steps={[["Purple", "#8619F4", "--pd-purple"], ["Pressed", "#55109C", "--pd-purple-pressed"], ["Light", "#C4A5F1", "--pd-purple-light"]]} />
+
+Pressed 색은 아래 자동 규칙(명도 96% → −35%)으로 계산한 값입니다.
+
+## Primary Color Palette (LINE)
+
+아래는 LDSM의 LINE 팔레트 원본 값입니다. Pax Def에서는 회색·파랑·네이비·빨강을 그대로 쓰고, LINE Green은 기록용으로만 남겨 둡니다.
 
 <Palette name="LINE Green" note="LINE 브랜드 색. 디스플레이 차이를 고려해 OS별로 정의되어 있습니다." steps={[["Green (iOS)", "#06C755", "--pd-green"], ["Green (Android)", "#4CC764", "--pd-green-android"]]} />
 
@@ -61,6 +72,6 @@ LINE White가 들어간 색에는 적용하지 않습니다. 자동 규칙으로
 ## 사용 원칙
 
 <Note>
-버튼에는 LINE Green, LINE Red, LINE Gray 500 이상, LINE Blue 500 이상을 씁니다.
+버튼에는 브랜드 보라(LDSM 원문에서는 LINE Green), LINE Red, LINE Gray 500 이상, LINE Blue 500 이상을 씁니다.
 빨강과 초록은 피드백 색으로 자주 쓰이지만, 적록색약 사용자에게는 구분이 어려우므로 색만으로 의미를 전달하지 마세요(아이콘·텍스트 병행).
 </Note>

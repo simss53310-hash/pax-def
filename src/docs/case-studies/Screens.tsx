@@ -102,7 +102,7 @@ export function ChatRoomScreen() {
   const bubble = (mine: boolean, text: string) => (
     <div style={{ display: "flex", justifyContent: mine ? "flex-end" : "flex-start", gap: 8, padding: "4px 16px" }}>
       {!mine && <Profile name="Cony" src={img(5)} size="small" />}
-      <span style={{ maxWidth: 220, padding: "8px 12px", borderRadius: 16, font: "var(--pd-body2)", background: mine ? "#06C755" : "#fff", color: mine ? "#fff" : "#111" }}>{text}</span>
+      <span style={{ maxWidth: 220, padding: "8px 12px", borderRadius: 16, font: "var(--pd-body2)", background: mine ? "#8619F4" : "#fff", color: mine ? "#fff" : "#111" }}>{text}</span>
     </div>
   );
   return (

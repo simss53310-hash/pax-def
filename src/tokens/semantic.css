@@ -25,8 +25,9 @@
   --pd-color-primary-border: var(--pd-gray-300);
   --pd-color-strong-border: var(--pd-gray-350);
 
-  --pd-color-accent: var(--pd-green);
-  --pd-color-accent-pressed: var(--pd-green-pressed);
+  --pd-color-accent: var(--pd-purple);
+  --pd-color-accent-pressed: var(--pd-purple-pressed);
+  --pd-color-accent-text: var(--pd-purple); /* 보라 글씨·아이콘 (다크: 밝은 보라) */
   --pd-color-destructive: var(--pd-red-400);
   --pd-color-destructive-pressed: var(--pd-red-pressed);
   --pd-color-informative: var(--pd-blue-500);
@@ -38,7 +39,7 @@
   --pd-color-toast-background: rgba(0, 0, 0, 0.7);
   --pd-color-tooltip-background: var(--pd-blue-500);
   --pd-color-unselected-control: var(--pd-gray-350);
-  --pd-focus-ring: 0 0 0 3px rgba(6, 199, 85, 0.35);
+  --pd-focus-ring: 0 0 0 3px rgba(134, 25, 244, 0.4);
 }
 
 [data-theme="dark"] {
@@ -53,6 +54,7 @@
   --pd-color-placeholder-text: rgba(255, 255, 255, 0.4);
   --pd-color-disabled-text: rgba(255, 255, 255, 0.4);
   --pd-color-link-text: var(--pd-blue-400);
+  --pd-color-accent-text: var(--pd-purple-light);
 
   --pd-color-primary-icon: var(--pd-white);
   --pd-color-secondary-icon: var(--pd-gray-500);

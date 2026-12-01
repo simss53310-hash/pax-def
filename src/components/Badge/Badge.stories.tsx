@@ -15,7 +15,7 @@ export const Count: Story = {};
 export const Types: Story = {
   render: () => (
     <div style={{ display: "flex", gap: 12, alignItems: "center" }}>
-      <Badge count={1} /><Badge count={28} /><Badge count={1200} /><Badge isNew /><Badge dot /><Badge count={5} tone="green" /><Badge count={5} tone="gray" />
+      <Badge count={1} /><Badge count={28} /><Badge count={1200} /><Badge isNew /><Badge dot /><Badge count={5} tone="primary" /><Badge count={5} tone="gray" />
     </div>
   ),
 };

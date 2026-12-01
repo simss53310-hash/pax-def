@@ -14,5 +14,5 @@ export default meta;
 type Story = StoryObj<typeof meta>;
 
 export const Default: Story = {};
-export const WithAction: Story = { args: { action: <BoxButton size="medium" buttonType="outline-green">새 채팅</BoxButton> } };
+export const WithAction: Story = { args: { action: <BoxButton size="medium" buttonType="outline-primary">새 채팅</BoxButton> } };
 export const NoResult: Story = { args: { icon: "search", title: "검색 결과가 없어요", description: "다른 검색어를 입력해 보세요." } };

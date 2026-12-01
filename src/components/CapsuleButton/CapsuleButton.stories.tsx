@@ -12,5 +12,5 @@ const meta = {
 export default meta;
 type Story = StoryObj<typeof meta>;
 
-export const Green: Story = {};
+export const Primary: Story = {};
 export const White: Story = { args: { tone: "white", children: "맨 위로", icon: <Icon name="arrow-up" size={16} /> } };

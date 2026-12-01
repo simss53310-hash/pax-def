@@ -11,7 +11,7 @@
 .pd-chip[data-variant="outlined"] { background: transparent; border-color: var(--pd-color-primary-border); }
 /* Filter: 선택 시 채움 / Choice: 선택 시 테두리 색 */
 .pd-chip[data-kind="filter"][aria-pressed="true"] { background: var(--pd-color-primary-text); color: var(--pd-color-background); border-color: transparent; }
-.pd-chip[data-kind="choice"][aria-checked="true"] { border-color: var(--pd-color-accent); color: var(--pd-color-accent); font-weight: var(--pd-weight-bold); }
+.pd-chip[data-kind="choice"][aria-checked="true"] { border-color: var(--pd-color-accent); color: var(--pd-color-accent-text); font-weight: var(--pd-weight-bold); }
 .pd-chip:active { filter: brightness(0.95); }
 .pd-chip:focus-visible { outline: none; box-shadow: var(--pd-focus-ring); }
 .pd-chip__img { width: 28px; height: 28px; border-radius: 50%; object-fit: cover; }

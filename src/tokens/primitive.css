@@ -7,6 +7,10 @@
   --pd-green: #06C755;
   --pd-green-android: #4CC764;
 
+  /* Pax Def Brand — Purple (메인 색상). LINE Green은 LDSM 팔레트 기록용으로 유지 */
+  --pd-purple: #8619F4;
+  --pd-purple-light: #C4A5F1; /* 어두운 배경 위 텍스트·아이콘 */
+
   /* LINE Gray (번호 500 이상을 텍스트 기본으로 사용, 400은 제한적으로) */
   --pd-white: #FFFFFF;
   --pd-gray-100: #FCFCFC;
@@ -48,6 +52,7 @@
 
   /* Pressed — HSV Value 자동 규칙으로 미리 계산한 값
    * V ≤ 32% → +45%,  33~86% → −20%,  ≥ 87% → −35%  (utils/pressedColor.ts) */
+  --pd-purple-pressed: #55109C;
   --pd-green-pressed: #04943F;
   --pd-red-pressed: #A62131;
   --pd-blue-pressed: #405CA6;

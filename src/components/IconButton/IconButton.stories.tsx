@@ -15,7 +15,7 @@ export const Plain: Story = {};
 export const Filled: Story = { args: { variant: "filled" } };
 export const Overlay: Story = {
   args: { variant: "overlay", "aria-label": "닫기", icon: <Icon name="close" /> },
-  decorators: [(S) => <div style={{ padding: 24, background: "linear-gradient(135deg,#638DFF,#06C755)", borderRadius: 12 }}><S /></div>],
+  decorators: [(S) => <div style={{ padding: 24, background: "linear-gradient(135deg,#638DFF,#8619F4)", borderRadius: 12 }}><S /></div>],
 };
 export const Sizes: Story = {
   render: (a) => (

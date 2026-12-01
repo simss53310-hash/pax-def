@@ -61,7 +61,7 @@ export function Popup({ open, onClose, title, description, image, option, type =
             <button key={a.label} type="button" className="pd-popup__simple-btn" data-primary={a.kind === "primary" || undefined} data-destructive={a.kind === "destructive" || undefined} onClick={a.onClick}>{a.label}</button>
           ) : (
             <BoxButton key={a.label} size="large" fullWidth onClick={a.onClick}
-              buttonType={a.kind === "destructive" ? "solid-red" : a.kind === "primary" ? "solid-green" : "outline-gray"}>{a.label}</BoxButton>
+              buttonType={a.kind === "destructive" ? "solid-red" : a.kind === "primary" ? "solid-primary" : "outline-gray"}>{a.label}</BoxButton>
           ),
         )}
       </div>

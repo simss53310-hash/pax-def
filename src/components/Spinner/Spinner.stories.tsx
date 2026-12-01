@@ -14,7 +14,7 @@ export const Default: Story = {};
 export const Tones: Story = {
   render: () => (
     <div style={{ display: "flex", gap: 16, alignItems: "center" }}>
-      <Spinner /><Spinner tone="green" />
+      <Spinner /><Spinner tone="primary" />
       <span style={{ background: "#111", padding: 8, borderRadius: 8, display: "inline-flex" }}><Spinner tone="white" /></span>
       <Spinner size={16} /><Spinner size={40} />
     </div>

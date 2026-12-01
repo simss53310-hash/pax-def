@@ -19,7 +19,7 @@ type Story = StoryObj<typeof meta>;
 export const NormalView: Story = { name: "Normal view (뒤로 가기)" };
 export const ModalView: Story = {
   name: "Modal view (닫기)",
-  args: { dismiss: "close", title: "채팅방 만들기", actions: <TextButton tone="green">완료</TextButton> },
+  args: { dismiss: "close", title: "채팅방 만들기", actions: <TextButton tone="primary">완료</TextButton> },
 };
 export const MainTab: Story = {
   args: {

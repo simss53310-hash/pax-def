@@ -7,7 +7,7 @@ export interface BannerProps {
   thumbnail?: string;
   /** image 톤일 때 배경 이미지 */
   backgroundImage?: string;
-  tone?: "gray" | "green" | "navy" | "image";
+  tone?: "gray" | "primary" | "navy" | "image";
   href?: string;
   /** 지정하면 오른쪽 위에 닫기 버튼 */
   onClose?: () => void;

@@ -16,7 +16,7 @@ export const Default: Story = {};
 export const Tones: Story = {
   render: (a) => (
     <div style={{ display: "flex", gap: 16 }}>
-      {(["black", "green", "blue", "gray", "red"] as const).map((t) => <TextButton key={t} {...a} tone={t}>{t}</TextButton>)}
+      {(["black", "primary", "blue", "gray", "red"] as const).map((t) => <TextButton key={t} {...a} tone={t}>{t}</TextButton>)}
     </div>
   ),
 };

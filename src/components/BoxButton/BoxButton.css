@@ -22,13 +22,13 @@
 .pd-box-button:disabled { cursor: not-allowed; color: var(--pd-bb-fg-disabled); }
 
 .pd-box-button[data-type="solid-red"] { --pd-bb-bg: var(--pd-color-destructive); --pd-bb-bg-pressed: var(--pd-color-destructive-pressed); }
-.pd-box-button[data-type="outline-green"],
+.pd-box-button[data-type="outline-primary"],
 .pd-box-button[data-type="outline-gray"],
 .pd-box-button[data-type="outline-red"] {
   --pd-bb-bg: transparent; --pd-bb-bg-pressed: var(--pd-color-highlight);
   --pd-bb-fg-disabled: var(--pd-color-disabled-text);
 }
-.pd-box-button[data-type="outline-green"] { --pd-bb-fg: var(--pd-color-accent); --pd-bb-border: var(--pd-color-accent); }
+.pd-box-button[data-type="outline-primary"] { --pd-bb-fg: var(--pd-color-accent-text); --pd-bb-border: var(--pd-color-accent); }
 .pd-box-button[data-type="outline-gray"] { --pd-bb-fg: var(--pd-color-primary-text); --pd-bb-border: var(--pd-color-primary-border); }
 .pd-box-button[data-type="outline-red"] { --pd-bb-fg: var(--pd-color-destructive); --pd-bb-border: var(--pd-color-destructive); }
 

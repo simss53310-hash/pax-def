@@ -8,7 +8,7 @@ export interface BadgeProps extends HTMLAttributes<HTMLSpanElement> {
   dot?: boolean;
   /** N 배지 (새 기능/콘텐츠) */
   isNew?: boolean;
-  tone?: "red" | "green" | "gray";
+  tone?: "red" | "primary" | "gray";
   max?: number;
 }
 

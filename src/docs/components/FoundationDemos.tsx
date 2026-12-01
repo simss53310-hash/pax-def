@@ -2,10 +2,10 @@ import { useState } from "react";
 import { pressedColor } from "../../utils/pressedColor";
 
 export function PressedDemo() {
-  const [hex, setHex] = useState("#06C755");
+  const [hex, setHex] = useState("#8619F4");
   let out = "";
   try { out = pressedColor(hex); } catch { out = ""; }
-  const presets = ["#06C755", "#FF334B", "#638DFF", "#4270ED", "#323B54", "#1F1F1F"];
+  const presets = ["#8619F4", "#06C755", "#FF334B", "#638DFF", "#4270ED", "#323B54", "#1F1F1F"];
   return (
     <div style={{ border: "1px solid #EFEFEF", borderRadius: 12, padding: 20, margin: "12px 0 28px", background: "#fff" }}>
       <div style={{ display: "flex", gap: 8, flexWrap: "wrap", marginBottom: 16 }}>
@@ -35,7 +35,7 @@ export function LayoutDemo() {
       </div>
       <div style={{ width: 375, maxWidth: "100%", border: "1px solid #EFEFEF", borderRadius: 12, background: "#fff", padding: "16px 0", position: "relative" }}>
         <div style={{ display: "grid", gridTemplateColumns: `repeat(${cols}, 1fr)`, gap: gutter, padding: "0 16px" }}>
-          {Array.from({ length: cols * 2 }, (_, i) => <div key={i} style={{ aspectRatio: "1", background: "#06C755", opacity: 0.85, borderRadius: 6 }} />)}
+          {Array.from({ length: cols * 2 }, (_, i) => <div key={i} style={{ aspectRatio: "1", background: "#8619F4", opacity: 0.85, borderRadius: 6 }} />)}
         </div>
         <div style={{ position: "absolute", top: 0, bottom: 0, left: 0, width: 16, background: "rgba(255,51,75,.15)" }} />
         <div style={{ position: "absolute", top: 0, bottom: 0, right: 0, width: 16, background: "rgba(255,51,75,.15)" }} />

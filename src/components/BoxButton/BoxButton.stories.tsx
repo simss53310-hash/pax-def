@@ -13,7 +13,7 @@ const meta = {
       description: {
         component:
           "화면의 중요한 액션을 실행하는 상자형 버튼입니다. 콘텐츠 영역이나 화면 하단에 놓습니다.\n\n" +
-          "- **초록/빨강 Solid**는 주요 버튼이므로 한 화면에 하나만 둡니다.\n" +
+          "- **Solid Primary(보라)·Solid Red**는 주요 버튼이므로 한 화면에 하나만 둡니다.\n" +
           "- 파괴적 액션(삭제·교체·제거)은 **Solid Red**를 씁니다. Outline Red는 단독으로 쓰지 않습니다.\n" +
           "- 비활성 상태에서는 배경은 그대로 두고 **라벨에만** disabled 색(흰색 40% / Gray 900 40%)을 적용합니다.\n" +
           "- 누른 상태 색은 HSV 명도 규칙으로 자동 계산합니다 (`pressedColor`).",
@@ -24,15 +24,15 @@ const meta = {
 export default meta;
 type Story = StoryObj<typeof meta>;
 
-export const SolidGreen: Story = {};
+export const SolidPrimary: Story = {};
 export const SolidRed: Story = { args: { buttonType: "solid-red", children: "삭제" } };
-export const OutlineGreen: Story = { args: { buttonType: "outline-green", children: "친구 추가" } };
+export const OutlinePrimary: Story = { args: { buttonType: "outline-primary", children: "친구 추가" } };
 export const OutlineGray: Story = { args: { buttonType: "outline-gray", children: "취소" } };
 
 export const States: Story = {
   render: (a) => (
     <div style={{ display: "grid", gridTemplateColumns: "repeat(4, auto)", gap: 12, alignItems: "center" }}>
-      {(["solid-green", "solid-red", "outline-green", "outline-gray"] as const).map((t) => (
+      {(["solid-primary", "solid-red", "outline-primary", "outline-gray"] as const).map((t) => (
         <div key={t} style={{ display: "contents" }}>
           <BoxButton {...a} buttonType={t} size="medium">Active</BoxButton>
           <BoxButton {...a} buttonType={t} size="medium" data-pressed="">Pressed</BoxButton>
@@ -59,7 +59,7 @@ export const OnOff: Story = {
   parameters: { docs: { description: { story: "on/off로 쓸 때 Solid는 켜진 상태, Outline은 꺼진 상태에만 씁니다." } } },
   render: (a) => (
     <div style={{ display: "flex", gap: 12 }}>
-      <BoxButton {...a} size="small" buttonType="solid-green" aria-pressed>팔로잉</BoxButton>
+      <BoxButton {...a} size="small" buttonType="solid-primary" aria-pressed>팔로잉</BoxButton>
       <BoxButton {...a} size="small" buttonType="outline-gray" aria-pressed={false}>팔로우</BoxButton>
     </div>
   ),

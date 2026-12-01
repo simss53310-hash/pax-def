@@ -1,14 +1,14 @@
 import { forwardRef, type ButtonHTMLAttributes, type ReactNode } from "react";
 import { cx } from "../../utils/cx";
 
-export type BoxButtonType = "solid-green" | "solid-red" | "outline-green" | "outline-gray" | "outline-red";
+export type BoxButtonType = "solid-primary" | "solid-red" | "outline-primary" | "outline-gray" | "outline-red";
 
 export interface BoxButtonProps extends Omit<ButtonHTMLAttributes<HTMLButtonElement>, "type"> {
   /**
    * 버튼 타입
-   * - `solid-green`: 기본 주요 액션 (화면당 1개)
+   * - `solid-primary`: 기본 주요 액션 (화면당 1개)
    * - `solid-red`: 삭제 등 파괴적 액션 (단독 사용 가능)
-   * - `outline-green` / `outline-gray`: 낮은 우선순위 액션
+   * - `outline-primary` / `outline-gray`: 낮은 우선순위 액션
    * - `outline-red`: 단독 사용 불가 — on/off 상태의 off 표현에만 사용
    */
   buttonType?: BoxButtonType;
@@ -22,7 +22,7 @@ export interface BoxButtonProps extends Omit<ButtonHTMLAttributes<HTMLButtonElem
 
 /** LDSM Box Button — 화면의 중요한 액션을 실행하는 가장 일반적인 버튼 */
 export const BoxButton = forwardRef<HTMLButtonElement, BoxButtonProps>(function BoxButton(
-  { buttonType = "solid-green", size = "large", fullWidth, loading, icon, htmlType = "button", className, children, disabled, ...rest },
+  { buttonType = "solid-primary", size = "large", fullWidth, loading, icon, htmlType = "button", className, children, disabled, ...rest },
   ref,
 ) {
   return (
